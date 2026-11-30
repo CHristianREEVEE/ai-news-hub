@@ -1,10 +1,31 @@
 {
-  "updatedAt": "2026-11-29T11:49:23.044727+00:00",
+  "updatedAt": "2026-11-30T13:25:58.154116+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
     {
       "rank": 1,
+      "id": "nb4t1ijettogbypr0fbcfcy8q",
+      "storyPublicId": "f7c59047-8182-4d2b-9893-0b5be2f6ec22",
+      "title": "谷歌CEO回应账号误封并宣布扩大SMS验证",
+      "source": {
+        "name": "X：Sundar Pichai (@sundarpichai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/nb4t1ijettogbypr0fbcfcy8q",
+        "original": "https://x.com/sundarpichai/status/2127253022636130380",
+        "story": "https://aihot.news/story/f7c59047-8182-4d2b-9893-0b5be2f6ec22"
+      },
+      "sourceCount": 1,
+      "signalCount": 13,
+      "participantCount": 14,
+      "sourceNames": [
+        "X：Sundar Pichai (@sundarpichai)"
+      ],
+      "latestAt": "2026-11-30T04:06:57.000Z"
+    },
+    {
+      "rank": 2,
       "id": "wxkw4txq9hmpj95l0vlpqt7sn",
       "storyPublicId": "840b7bfa-805e-41d3-b87e-0ba20fb08d69",
       "title": "OpenAI反诉苹果窃密并施压供应商",
@@ -16,18 +37,16 @@
         "original": "https://x.com/rohanpaul_ai/status/2126428722907812197",
         "story": "https://aihot.news/story/840b7bfa-805e-41d3-b87e-0ba20fb08d69"
       },
-      "sourceCount": 3,
-      "signalCount": 26,
-      "participantCount": 29,
+      "sourceCount": 1,
+      "signalCount": 14,
+      "participantCount": 15,
       "sourceNames": [
-        "TechCrunch：AI（RSS）",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "The Decoder：AI News（RSS）"
+        "TechCrunch：AI（RSS）"
       ],
       "latestAt": "2026-11-28T17:46:47.000Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "ucmxksp2vlzo3c4i307lmp5hz",
       "storyPublicId": "0ee9cdd0-473b-419d-a801-618802c7841e",
       "title": "Epic CEO 批 Claude 误判研究为蒸馏，Anthropic 回应",
@@ -40,8 +59,8 @@
         "story": "https://aihot.news/story/0ee9cdd0-473b-419d-a801-618802c7841e"
       },
       "sourceCount": 2,
-      "signalCount": 15,
-      "participantCount": 17,
+      "signalCount": 13,
+      "participantCount": 15,
       "sourceNames": [
         "IT之家·人工智能",
         "TechCrunch：AI（RSS）"
@@ -49,72 +68,92 @@
       "latestAt": "2026-11-29T02:19:40.183Z"
     },
     {
-      "rank": 3,
-      "id": "zpsmo86xrb9gwjcei9vludb35",
-      "storyPublicId": "ee73cd5a-f9fb-4e58-8835-c9b40881edfe",
-      "title": "马斯克称谷歌有意扩大租用SpaceX算力",
+      "rank": 4,
+      "id": "ptrxu54qxekjq6xq4rvgjugm2",
+      "storyPublicId": "36769627-e0d6-437a-b6d6-da1956416b5b",
+      "title": "腾讯发布 AI 语音助手 Chatterfly，四端上线",
       "source": {
-        "name": "X：Rohan Paul (@rohanpaul_ai)"
+        "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/zpsmo86xrb9gwjcei9vludb35",
-        "original": "https://x.com/rohanpaul_ai/status/2126719071375003999",
-        "story": "https://aihot.news/story/ee73cd5a-f9fb-4e58-8835-c9b40881edfe"
+        "aihot": "https://aihot.news/items/ptrxu54qxekjq6xq4rvgjugm2",
+        "original": "https://www.ithome.com/1/034/342.htm",
+        "story": "https://aihot.news/story/36769627-e0d6-437a-b6d6-da1956416b5b"
       },
       "sourceCount": 2,
       "signalCount": 7,
       "participantCount": 9,
       "sourceNames": [
-        "X：Rohan Paul (@rohanpaul_ai)",
+        "公众号：腾讯元宝",
         "IT之家·人工智能"
       ],
-      "latestAt": "2026-11-28T16:45:13.000Z"
-    },
-    {
-      "rank": 4,
-      "id": "xm92utwg1pnubws7t5hmdpwqz",
-      "storyPublicId": "5c1b6a93-9dc8-488c-ac5b-1e6c7fe626f8",
-      "title": "美空军 Cloud One 云平台遭黑客入侵控制面",
-      "source": {
-        "name": "The Decoder：AI News（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/xm92utwg1pnubws7t5hmdpwqz",
-        "original": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
-        "story": "https://aihot.news/story/5c1b6a93-9dc8-488c-ac5b-1e6c7fe626f8"
-      },
-      "sourceCount": 2,
-      "signalCount": 10,
-      "participantCount": 12,
-      "sourceNames": [
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "The Decoder：AI News（RSS）"
-      ],
-      "latestAt": "2026-11-27T18:48:45.000Z"
+      "latestAt": "2026-11-30T03:59:23.000Z"
     },
     {
       "rank": 5,
-      "id": "pxv1mlpjsgryssaduxl01w5b4",
-      "storyPublicId": "36769627-e0d6-437a-b6d6-da1956416b5b",
-      "title": "腾讯 Chatterfly 输入法安卓内测，语音助手将发布",
+      "id": "qecdh6fgwlxhw5u0bwlyzjlls",
+      "storyPublicId": "6dfe479f-98d9-42b7-9cc2-37e77383c4e4",
+      "title": "马斯克称AI推动SpaceX与Tesla融合，WSJ称双方接近全股票合并",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/qecdh6fgwlxhw5u0bwlyzjlls",
+        "original": "https://x.com/rohanpaul_ai/status/2123235673117524383",
+        "story": "https://aihot.news/story/6dfe479f-98d9-42b7-9cc2-37e77383c4e4"
+      },
+      "sourceCount": 1,
+      "signalCount": 7,
+      "participantCount": 8,
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)"
+      ],
+      "latestAt": "2026-11-29T21:54:01.000Z"
+    },
+    {
+      "rank": 6,
+      "id": "w6dv8vr7x99b5oulj19g2u1le",
+      "storyPublicId": "5fd6c55d-2625-4c34-b193-0d3f9321e118",
+      "title": "AWS推出AI原生办公套件Quick",
       "source": {
         "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/pxv1mlpjsgryssaduxl01w5b4",
-        "original": "https://www.ithome.com/1/030/576.htm",
-        "story": "https://aihot.news/story/36769627-e0d6-437a-b6d6-da1956416b5b"
+        "aihot": "https://aihot.news/items/w6dv8vr7x99b5oulj19g2u1le",
+        "original": "https://www.ithome.com/1/034/691.htm",
+        "story": "https://aihot.news/story/5fd6c55d-2625-4c34-b193-0d3f9321e118"
       },
       "sourceCount": 1,
-      "signalCount": 3,
-      "participantCount": 4,
+      "signalCount": 5,
+      "participantCount": 6,
       "sourceNames": [
         "IT之家·人工智能"
       ],
-      "latestAt": "2026-11-29T07:03:47.507Z"
+      "latestAt": "2026-11-30T11:18:44.333Z"
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "id": "n5vkiegbrmyozh964yaxxiyq7",
+      "storyPublicId": "04ee4171-a508-4e8c-afaf-ce1cf5492560",
+      "title": "数学家警告AI或威胁RSA加密",
+      "source": {
+        "name": "Hacker News：AI 热帖"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/n5vkiegbrmyozh964yaxxiyq7",
+        "original": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+        "story": "https://aihot.news/story/04ee4171-a508-4e8c-afaf-ce1cf5492560"
+      },
+      "sourceCount": 1,
+      "signalCount": 7,
+      "participantCount": 8,
+      "sourceNames": [
+        "The Decoder：AI News（RSS）"
+      ],
+      "latestAt": "2026-11-29T15:40:31.000Z"
+    },
+    {
+      "rank": 8,
       "id": "lp0snt9lfrx5ju7mg3wma6hnw",
       "storyPublicId": "74578987-a1ed-4ce0-96b8-658226459865",
       "title": "Google 发布 Gemini 4 Neon，付费 API 首日用量创纪录",
@@ -127,8 +166,8 @@
         "story": "https://aihot.news/story/74578987-a1ed-4ce0-96b8-658226459865"
       },
       "sourceCount": 2,
-      "signalCount": 4,
-      "participantCount": 6,
+      "signalCount": 5,
+      "participantCount": 7,
       "sourceNames": [
         "IT之家·人工智能",
         "X：Gemini (@GeminiApp)"
@@ -136,89 +175,47 @@
       "latestAt": "2026-11-29T07:23:45.397Z"
     },
     {
-      "rank": 7,
-      "id": "ktpcl236ecuwcfuwi9zjuk1k4",
-      "storyPublicId": "b441cdf0-d254-4ce0-a5ac-91103dd9e3b4",
-      "title": "冯骥发长文：AI或已逐渐控制世界",
+      "rank": 9,
+      "id": "mabfpare1di2rj3dletdfb1mt",
+      "storyPublicId": "3149d335-2d9b-4de3-a506-e8ee14bacdbf",
+      "title": "阶跃星辰 Step 5 早期版本以 HungerG 现身 Qoder",
       "source": {
-        "name": "IT之家·人工智能"
+        "name": "X：阶跃星辰 StepFun (@StepFun_ai)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/ktpcl236ecuwcfuwi9zjuk1k4",
-        "original": "https://www.ithome.com/1/034/049.htm",
-        "story": "https://aihot.news/story/b441cdf0-d254-4ce0-a5ac-91103dd9e3b4"
-      },
-      "sourceCount": 1,
-      "signalCount": 5,
-      "participantCount": 6,
-      "sourceNames": [
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-11-29T00:38:02.340Z"
-    },
-    {
-      "rank": 8,
-      "id": "j903zx9d0v80rsxi3aw7yj12s",
-      "storyPublicId": "470de0b8-1a78-460e-9e79-ae8956673780",
-      "title": "MiniMax称内部模型可逆向复刻闭源软件",
-      "source": {
-        "name": "公众号：MiniMax（稀宇科技）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-        "original": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw",
-        "story": "https://aihot.news/story/470de0b8-1a78-460e-9e79-ae8956673780"
+        "aihot": "https://aihot.news/items/mabfpare1di2rj3dletdfb1mt",
+        "original": "https://x.com/StepFun_ai/status/2127248892739948792",
+        "story": "https://aihot.news/story/3149d335-2d9b-4de3-a506-e8ee14bacdbf"
       },
       "sourceCount": 2,
-      "signalCount": 2,
-      "participantCount": 4,
+      "signalCount": 4,
+      "participantCount": 6,
       "sourceNames": [
         "IT之家·人工智能",
-        "公众号：MiniMax（稀宇科技）"
+        "X：阶跃星辰 StepFun (@StepFun_ai)"
       ],
-      "latestAt": "2026-11-29T08:47:22.697Z"
-    },
-    {
-      "rank": 9,
-      "id": "u5mz13kgn2hpcue2blsu09sr2",
-      "storyPublicId": "b46a37d1-ba42-4804-84d8-4b6980930440",
-      "title": "美国陆军公开招募租地建AI数据中心与发电设施",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/u5mz13kgn2hpcue2blsu09sr2",
-        "original": "https://www.ithome.com/1/034/041.htm",
-        "story": "https://aihot.news/story/b46a37d1-ba42-4804-84d8-4b6980930440"
-      },
-      "sourceCount": 1,
-      "signalCount": 4,
-      "participantCount": 5,
-      "sourceNames": [
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-11-28T23:56:08.597Z"
+      "latestAt": "2026-11-30T06:46:06.913Z"
     },
     {
       "rank": 10,
-      "id": "srd2q271agszemkfczg1961p7",
-      "storyPublicId": "c5507302-b63d-46ea-bc32-2acd28bd39a7",
-      "title": "王兴：美团与微信小微合作推进，明年AI资本开支将降",
+      "id": "zpsmo86xrb9gwjcei9vludb35",
+      "storyPublicId": "ee73cd5a-f9fb-4e58-8835-c9b40881edfe",
+      "title": "马斯克称谷歌有意扩大租用SpaceX算力",
       "source": {
-        "name": "IT之家·人工智能"
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/srd2q271agszemkfczg1961p7",
-        "original": "https://www.ithome.com/1/033/748.htm",
-        "story": "https://aihot.news/story/c5507302-b63d-46ea-bc32-2acd28bd39a7"
+        "aihot": "https://aihot.news/items/zpsmo86xrb9gwjcei9vludb35",
+        "original": "https://x.com/rohanpaul_ai/status/2126719071375003999",
+        "story": "https://aihot.news/story/ee73cd5a-f9fb-4e58-8835-c9b40881edfe"
       },
       "sourceCount": 1,
-      "signalCount": 6,
-      "participantCount": 7,
+      "signalCount": 8,
+      "participantCount": 9,
       "sourceNames": [
-        "IT之家·人工智能"
+        "X：Rohan Paul (@rohanpaul_ai)"
       ],
-      "latestAt": "2026-11-27T13:06:05.543Z"
+      "latestAt": "2026-11-28T16:45:13.000Z"
     }
   ]
 }
