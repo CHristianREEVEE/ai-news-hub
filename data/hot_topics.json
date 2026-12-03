@@ -1,117 +1,118 @@
 {
-  "updatedAt": "2026-12-01T20:54:24.981544+00:00",
+  "updatedAt": "2026-12-03T02:02:08.814943+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "id": "ozkgyrhgjproaq8kp1mpin5gf",
-      "storyPublicId": "8c2d62ab-5ea6-49e2-9a3c-010dafdd0523",
-      "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
-      "source": {
-        "name": "Cloudflare AI 博客"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
-        "original": "https://blog.cloudflare.com/pq-is-still-safe/",
-        "story": "https://aihot.news/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
-      },
-      "sourceCount": 7,
-      "signalCount": 34,
-      "participantCount": 41,
-      "sourceNames": [
-        "Ars Technica：AI（RSS）",
-        "a16z：News（RSS）",
-        "IBM Research：AI",
-        "IT之家·人工智能",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "Cloudflare AI 博客",
-        "X：Anthropic (@AnthropicAI)"
-      ],
-      "latestAt": "2026-12-01T19:17:08.000Z"
-    },
-    {
-      "rank": 2,
-      "id": "d5k1tq2gbskrefb6s5d7lhfrc",
-      "storyPublicId": "f4ad855d-fcbb-4f2a-ac53-d30005635b8c",
-      "title": "Cursor 更名 Grok Build 并宣布从零重写",
-      "source": {
-        "name": "Grok：News（网页）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/d5k1tq2gbskrefb6s5d7lhfrc",
-        "original": "https://grok.com/news/cursor-is-now-grok-build",
-        "story": "https://aihot.news/story/f4ad855d-fcbb-4f2a-ac53-d30005635b8c"
-      },
-      "sourceCount": 6,
-      "signalCount": 34,
-      "participantCount": 40,
-      "sourceNames": [
-        "X：Matt Palmer（SpaceXSI，Grok Bot） (@mattyp)",
-        "Simon Willison 博客",
-        "IT之家·人工智能",
-        "The Decoder：AI News（RSS）",
-        "X：Cursor (@build)",
-        "Grok：News（网页）"
-      ],
-      "latestAt": "2026-12-01T16:47:25.000Z"
-    },
-    {
-      "rank": 3,
-      "id": "v8ll2kxqcobo35vsfut7bu42i",
-      "storyPublicId": "03c0909d-80e6-4593-803c-f10a5af664bd",
-      "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
-      "source": {
-        "name": "Dario Amodei：Blog（网页）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
-        "original": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "story": "https://aihot.news/story/03c0909d-80e6-4593-803c-f10a5af664bd"
-      },
-      "sourceCount": 8,
-      "signalCount": 40,
-      "participantCount": 48,
-      "sourceNames": [
-        "X：indigo (@indigox)",
-        "Ars Technica：AI（RSS）",
-        "TechCrunch：AI（RSS）",
-        "The Verge：AI（RSS）",
-        "The Decoder：AI News（RSS）",
-        "IT之家·人工智能",
-        "X：Dario Amodei (@DarioAmodei)",
-        "Dario Amodei：Blog（网页）"
-      ],
-      "latestAt": "2026-11-30T23:55:19.000Z"
-    },
-    {
-      "rank": 4,
-      "id": "ikclp23b6vmbj3vrih67nawgc",
+      "id": "iqb8bdk0zq0ou8gmb77xx2ap6",
       "storyPublicId": "0ff167e3-98d9-4102-b8fe-9b56fa172386",
       "title": "Amazon 发布首个开源权重模型 Ergo",
       "source": {
-        "name": "TechCrunch：AI（RSS）"
+        "name": "The Decoder：AI News（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/ikclp23b6vmbj3vrih67nawgc",
-        "original": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "aihot": "https://aihot.news/items/iqb8bdk0zq0ou8gmb77xx2ap6",
+        "original": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
         "story": "https://aihot.news/story/0ff167e3-98d9-4102-b8fe-9b56fa172386"
       },
-      "sourceCount": 3,
-      "signalCount": 21,
-      "participantCount": 24,
+      "sourceCount": 7,
+      "signalCount": 57,
+      "participantCount": 64,
       "sourceNames": [
         "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
-        "TechCrunch：AI（RSS）",
-        "LMSYS Blog"
+        "MarkTechPost（RSS）",
+        "IT之家·人工智能",
+        "X：Andrew Ng（DeepLearning.AI 创始人） (@AndrewYNg)",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "The Decoder：AI News（RSS）",
+        "TechCrunch：AI（RSS）"
       ],
-      "latestAt": "2026-12-01T18:37:31.000Z"
+      "latestAt": "2026-12-02T11:24:52.000Z"
+    },
+    {
+      "rank": 2,
+      "id": "lk1pi512d2ghitztfsmmmzd4g",
+      "storyPublicId": "9ba36bba-3cd1-40c9-b311-35e022a99425",
+      "title": "OpenAI 将 Dots 扩展至全球付费计划",
+      "source": {
+        "name": "OpenAI 官网动态"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+        "original": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "story": "https://aihot.news/story/9ba36bba-3cd1-40c9-b311-35e022a99425"
+      },
+      "sourceCount": 5,
+      "signalCount": 21,
+      "participantCount": 26,
+      "sourceNames": [
+        "X：Sam Altman (@sama)",
+        "IT之家·人工智能",
+        "The Decoder：AI News（RSS）",
+        "TechCrunch：AI（RSS）",
+        "The Verge：AI（RSS）"
+      ],
+      "latestAt": "2026-12-02T22:03:41.000Z"
+    },
+    {
+      "rank": 3,
+      "id": "ubu8f35tq1clz0ejtx6su14jv",
+      "storyPublicId": "0debe83c-baba-4dcd-99f7-dff16f586384",
+      "title": "Google发布Gemini 4 Live与实时翻译模型",
+      "source": {
+        "name": "X：Google AI (@GoogleAI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+        "original": "https://x.com/GoogleAI/status/2128176366466093527",
+        "story": "https://aihot.news/story/0debe83c-baba-4dcd-99f7-dff16f586384"
+      },
+      "sourceCount": 9,
+      "signalCount": 14,
+      "participantCount": 23,
+      "sourceNames": [
+        "X：Google AI Studio (@GoogleAIStudio)",
+        "The Decoder：AI News（RSS）",
+        "Ars Technica：AI（RSS）",
+        "The Verge：AI（RSS）",
+        "IT之家·人工智能",
+        "X：Logan Kilpatrick (@OfficialLoganK)",
+        "X：Artificial Analysis (@ArtificialAnlys)",
+        "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)"
+      ],
+      "latestAt": "2026-12-02T23:17:59.000Z"
+    },
+    {
+      "rank": 4,
+      "id": "aezc9cgamzs2bxrihpjy3b9i4",
+      "storyPublicId": "3f6ff8b8-072c-4dcc-a5f1-8778696713d8",
+      "title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/aezc9cgamzs2bxrihpjy3b9i4",
+        "original": "https://x.com/rohanpaul_ai/status/2128288058709774648",
+        "story": "https://aihot.news/story/3f6ff8b8-072c-4dcc-a5f1-8778696713d8"
+      },
+      "sourceCount": 5,
+      "signalCount": 11,
+      "participantCount": 16,
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "IT之家·人工智能",
+        "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+        "X：OpenAI (@OpenAI)",
+        "X：Cursor (@build)"
+      ],
+      "latestAt": "2026-12-03T00:39:49.000Z"
     },
     {
       "rank": 5,
       "id": "ffrrvz6zmq5axo865jlny7d6w",
       "storyPublicId": "f97b9a06-2447-4438-9704-de9f48e34000",
-      "title": "英伟达联合SpaceX发布太空AI计算平台",
+      "title": "英伟达联合SpaceX发布太空AI计算平台Kyber Galaxy",
       "source": {
         "name": "NVIDIA：Newsroom（RSS）"
       },
@@ -120,10 +121,11 @@
         "original": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
         "story": "https://aihot.news/story/f97b9a06-2447-4438-9704-de9f48e34000"
       },
-      "sourceCount": 6,
-      "signalCount": 15,
-      "participantCount": 21,
+      "sourceCount": 7,
+      "signalCount": 26,
+      "participantCount": 33,
       "sourceNames": [
+        "TechCrunch：AI（RSS）",
         "X：Rohan Paul (@rohanpaul_ai)",
         "The Verge：AI（RSS）",
         "X：SpaceX Super Intelligence (@SpaceXSI)",
@@ -131,109 +133,31 @@
         "IT之家·人工智能",
         "NVIDIA：Newsroom（RSS）"
       ],
-      "latestAt": "2026-12-01T20:14:04.000Z"
+      "latestAt": "2026-12-01T21:31:12.000Z"
     },
     {
       "rank": 6,
-      "id": "fpgrp59hbnai4o8zc1wuca5iw",
-      "storyPublicId": "5fd6c55d-2625-4c34-b193-0d3f9321e118",
-      "title": "AWS 推出 Quick 三款 AI 办公应用",
+      "id": "lfqgyg1q425angg2smahjv8pz",
+      "storyPublicId": "e111ede8-ce2f-4f96-b649-2c280406507e",
+      "title": "黄仁勋复任英伟达CEO，将出席两院听证会",
       "source": {
         "name": "TechCrunch：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/fpgrp59hbnai4o8zc1wuca5iw",
-        "original": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-        "story": "https://aihot.news/story/5fd6c55d-2625-4c34-b193-0d3f9321e118"
+        "aihot": "https://aihot.news/items/lfqgyg1q425angg2smahjv8pz",
+        "original": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
+        "story": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e"
       },
-      "sourceCount": 6,
-      "signalCount": 24,
-      "participantCount": 30,
+      "sourceCount": 1,
+      "signalCount": 18,
+      "participantCount": 19,
       "sourceNames": [
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "Ars Technica：AI（RSS）",
-        "The Decoder：AI News（RSS）",
-        "TechCrunch：AI（RSS）",
-        "The Verge：AI（RSS）",
-        "IT之家·人工智能"
+        "X：Rohan Paul (@rohanpaul_ai)"
       ],
-      "latestAt": "2026-11-30T22:51:52.000Z"
+      "latestAt": "2026-12-02T05:07:58.000Z"
     },
     {
       "rank": 7,
-      "id": "yyd2gojnyx854l0x6zjzmgrq4",
-      "storyPublicId": "7725a22c-7e48-4d81-a01f-683363dd2322",
-      "title": "OpenAI 提出为超级智能设智能上限",
-      "source": {
-        "name": "OpenAI 官网动态"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
-        "original": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "story": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322"
-      },
-      "sourceCount": 4,
-      "signalCount": 18,
-      "participantCount": 22,
-      "sourceNames": [
-        "TechCrunch：AI（RSS）",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "The Decoder：AI News（RSS）",
-        "X：Sam Altman (@sama)"
-      ],
-      "latestAt": "2026-11-30T21:17:40.000Z"
-    },
-    {
-      "rank": 8,
-      "id": "m846yjxe1sc9jrcoq9zposhzx",
-      "storyPublicId": "a3952dee-e856-47be-9d99-b40cdea362cd",
-      "title": "中国扩大机器人及零部件出口管制",
-      "source": {
-        "name": "Ars Technica：AI（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/m846yjxe1sc9jrcoq9zposhzx",
-        "original": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-        "story": "https://aihot.news/story/a3952dee-e856-47be-9d99-b40cdea362cd"
-      },
-      "sourceCount": 2,
-      "signalCount": 18,
-      "participantCount": 20,
-      "sourceNames": [
-        "X：X.PIN (@thexpin)",
-        "Ars Technica：AI（RSS）"
-      ],
-      "latestAt": "2026-12-01T07:01:21.000Z"
-    },
-    {
-      "rank": 9,
-      "id": "iofe1mxlvbgk8liiwyrcs5ew3",
-      "storyPublicId": "e584ffe8-f693-4f82-89a3-01cf63a9cdc3",
-      "title": "火山引擎发布 Seed Audio 1.5 音频模型",
-      "source": {
-        "name": "字节 Seed 研究动态"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3",
-        "original": "https://seed.bytedance.com/zh/blog/%E4%BB%8E%E9%9F%B3%E9%A2%91%E5%88%9B%E4%BD%9C%E8%B5%B0%E5%90%91%E4%B8%93%E4%B8%9A%E7%94%9F%E4%BA%A7-seed-audio-1-5-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
-        "story": "https://aihot.news/story/e584ffe8-f693-4f82-89a3-01cf63a9cdc3"
-      },
-      "sourceCount": 7,
-      "signalCount": 12,
-      "participantCount": 19,
-      "sourceNames": [
-        "公众号：卡尔的AI沃茨",
-        "X：卡兹克 (@Khazix0918)",
-        "公众号：数字生命卡兹克",
-        "X：Higgsfield AI (@higgsfield)",
-        "X：fal (@fal)",
-        "IT之家·人工智能",
-        "公众号：火山引擎"
-      ],
-      "latestAt": "2026-12-01T15:19:09.000Z"
-    },
-    {
-      "rank": 10,
       "id": "dty6g0cbqyqw94lwnyc6r6qg2",
       "storyPublicId": "e5f57401-b8fe-4ac8-8f86-e1fb1251a765",
       "title": "Google DeepMind 开源细胞响应预测模型 CellGemma",
@@ -245,13 +169,85 @@
         "original": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
         "story": "https://aihot.news/story/e5f57401-b8fe-4ac8-8f86-e1fb1251a765"
       },
-      "sourceCount": 1,
-      "signalCount": 11,
-      "participantCount": 12,
+      "sourceCount": 5,
+      "signalCount": 20,
+      "participantCount": 25,
       "sourceNames": [
+        "The Decoder：AI News（RSS）",
+        "MarkTechPost（RSS）",
+        "IT之家·人工智能",
+        "X：Rohan Paul (@rohanpaul_ai)",
         "X：Demis Hassabis (@demishassabis)"
       ],
-      "latestAt": "2026-12-01T19:42:17.000Z"
+      "latestAt": "2026-12-02T12:59:04.000Z"
+    },
+    {
+      "rank": 8,
+      "id": "tsraexbfn5f7gqs6jteis7d2v",
+      "storyPublicId": "2463d589-e0e9-4642-b52b-8056a255d3e2",
+      "title": "Meta Muse Charm 定价 299 美元并在美国开售",
+      "source": {
+        "name": "X：Mark Zuckerberg (@finkd)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/tsraexbfn5f7gqs6jteis7d2v",
+        "original": "https://x.com/finkd/status/2127817557554143561",
+        "story": "https://aihot.news/story/2463d589-e0e9-4642-b52b-8056a255d3e2"
+      },
+      "sourceCount": 5,
+      "signalCount": 17,
+      "participantCount": 22,
+      "sourceNames": [
+        "The Decoder：AI News（RSS）",
+        "IT之家·人工智能",
+        "TechCrunch：AI（RSS）",
+        "The Verge：AI（RSS）",
+        "X：Mark Zuckerberg (@finkd)"
+      ],
+      "latestAt": "2026-12-02T12:43:38.000Z"
+    },
+    {
+      "rank": 9,
+      "id": "d5k1tq2gbskrefb6s5d7lhfrc",
+      "storyPublicId": "f4ad855d-fcbb-4f2a-ac53-d30005635b8c",
+      "title": "Cursor 更名 Grok Build 并宣布从零重写",
+      "source": {
+        "name": "Grok：News（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/d5k1tq2gbskrefb6s5d7lhfrc",
+        "original": "https://grok.com/news/cursor-is-now-grok-build",
+        "story": "https://aihot.news/story/f4ad855d-fcbb-4f2a-ac53-d30005635b8c"
+      },
+      "sourceCount": 2,
+      "signalCount": 22,
+      "participantCount": 24,
+      "sourceNames": [
+        "X：Matt Palmer（SpaceXSI，Grok Bot） (@mattyp)",
+        "Simon Willison 博客"
+      ],
+      "latestAt": "2026-12-01T16:47:25.000Z"
+    },
+    {
+      "rank": 10,
+      "id": "o624yn9winonaccvdgsvcu09z",
+      "storyPublicId": "5499bd21-6b67-4890-a8b6-be7d7ec578d4",
+      "title": "黄仁勋意外现身英伟达GTC大会",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/o624yn9winonaccvdgsvcu09z",
+        "original": "https://x.com/rohanpaul_ai/status/2128254560225706438",
+        "story": "https://aihot.news/story/5499bd21-6b67-4890-a8b6-be7d7ec578d4"
+      },
+      "sourceCount": 1,
+      "signalCount": 12,
+      "participantCount": 13,
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)"
+      ],
+      "latestAt": "2026-12-02T22:26:42.000Z"
     }
   ]
 }
