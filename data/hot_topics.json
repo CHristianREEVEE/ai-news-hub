@@ -1,163 +1,34 @@
 {
-  "updatedAt": "2026-12-04T04:08:08.913199+00:00",
+  "updatedAt": "2026-12-05T11:48:45.010165+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "id": "zdjrszsvuvk9l9rdbehkvwit4",
-      "storyPublicId": "9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
-      "title": "八家科技公司联合支持后量子密码迁移",
-      "source": {
-        "name": "Anthropic：Newsroom（网页）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/zdjrszsvuvk9l9rdbehkvwit4",
-        "original": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-        "story": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8"
-      },
-      "sourceCount": 7,
-      "signalCount": 46,
-      "participantCount": 53,
-      "sourceNames": [
-        "The Verge：AI（RSS）",
-        "The Decoder：AI News（RSS）",
-        "Simon Willison 博客",
-        "X：OpenAI (@OpenAI)",
-        "X：Sundar Pichai (@sundarpichai)",
-        "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-        "X：Rohan Paul (@rohanpaul_ai)"
-      ],
-      "latestAt": "2026-12-03T15:16:24.000Z"
-    },
-    {
-      "rank": 2,
-      "id": "lfqgyg1q425angg2smahjv8pz",
+      "id": "dc1hnvve5qwfme72tu6bjuwdh",
       "storyPublicId": "e111ede8-ce2f-4f96-b649-2c280406507e",
       "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
       "source": {
         "name": "TechCrunch：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/lfqgyg1q425angg2smahjv8pz",
-        "original": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
+        "aihot": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+        "original": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
         "story": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e"
       },
-      "sourceCount": 3,
-      "signalCount": 32,
-      "participantCount": 35,
-      "sourceNames": [
-        "TechCrunch：AI（RSS）",
-        "The Verge：AI（RSS）",
-        "X：Rohan Paul (@rohanpaul_ai)"
-      ],
-      "latestAt": "2026-12-04T00:35:52.000Z"
-    },
-    {
-      "rank": 3,
-      "id": "lh39lmgejvzjio6dieq32pkd2",
-      "storyPublicId": "62b82e67-c663-4fe3-9b0c-ea3ba9098a51",
-      "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
-      "source": {
-        "name": "MiniMax GitHub"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2",
-        "original": "https://github.com/MiniMax-AI/MiniMax-M4",
-        "story": "https://aihot.news/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51"
-      },
       "sourceCount": 4,
-      "signalCount": 24,
-      "participantCount": 28,
-      "sourceNames": [
-        "X：MiniMax (@MiniMax_AI)",
-        "X：Arena (@arena)",
-        "IT之家·人工智能",
-        "Vercel AI 动态"
-      ],
-      "latestAt": "2026-12-03T21:18:21.000Z"
-    },
-    {
-      "rank": 4,
-      "id": "aezc9cgamzs2bxrihpjy3b9i4",
-      "storyPublicId": "3f6ff8b8-072c-4dcc-a5f1-8778696713d8",
-      "title": "OpenAI 撤回断供，GPT 6 系列继续供应 Grok Build",
-      "source": {
-        "name": "X：Rohan Paul (@rohanpaul_ai)"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/aezc9cgamzs2bxrihpjy3b9i4",
-        "original": "https://x.com/rohanpaul_ai/status/2128288058709774648",
-        "story": "https://aihot.news/story/3f6ff8b8-072c-4dcc-a5f1-8778696713d8"
-      },
-      "sourceCount": 6,
-      "signalCount": 25,
+      "signalCount": 27,
       "participantCount": 31,
       "sourceNames": [
-        "TechCrunch：AI（RSS）",
         "X：Rohan Paul (@rohanpaul_ai)",
-        "IT之家·人工智能",
-        "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
-        "X：OpenAI (@OpenAI)",
-        "X：Cursor (@build)"
-      ],
-      "latestAt": "2026-12-03T02:10:36.000Z"
-    },
-    {
-      "rank": 5,
-      "id": "ubu8f35tq1clz0ejtx6su14jv",
-      "storyPublicId": "0debe83c-baba-4dcd-99f7-dff16f586384",
-      "title": "Google发布Gemini 4 Live与实时翻译模型",
-      "source": {
-        "name": "X：Google AI (@GoogleAI)"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
-        "original": "https://x.com/GoogleAI/status/2128176366466093527",
-        "story": "https://aihot.news/story/0debe83c-baba-4dcd-99f7-dff16f586384"
-      },
-      "sourceCount": 8,
-      "signalCount": 25,
-      "participantCount": 33,
-      "sourceNames": [
-        "X：Google AI Studio (@GoogleAIStudio)",
-        "The Decoder：AI News（RSS）",
-        "Ars Technica：AI（RSS）",
-        "The Verge：AI（RSS）",
-        "IT之家·人工智能",
-        "X：Logan Kilpatrick (@OfficialLoganK)",
-        "X：Artificial Analysis (@ArtificialAnlys)",
-        "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)"
-      ],
-      "latestAt": "2026-12-02T23:17:59.000Z"
-    },
-    {
-      "rank": 6,
-      "id": "lk1pi512d2ghitztfsmmmzd4g",
-      "storyPublicId": "9ba36bba-3cd1-40c9-b311-35e022a99425",
-      "title": "OpenAI 将 Dots 扩展至全球付费计划",
-      "source": {
-        "name": "OpenAI 官网动态"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
-        "original": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-        "story": "https://aihot.news/story/9ba36bba-3cd1-40c9-b311-35e022a99425"
-      },
-      "sourceCount": 5,
-      "signalCount": 26,
-      "participantCount": 31,
-      "sourceNames": [
-        "X：Ed Bayes（OpenAI，Codex 产品设计） (@edbayes)",
-        "IT之家·人工智能",
-        "The Decoder：AI News（RSS）",
+        "Big Technology（热点 RSS）",
         "TechCrunch：AI（RSS）",
         "The Verge：AI（RSS）"
       ],
-      "latestAt": "2026-12-03T18:19:45.000Z"
+      "latestAt": "2026-12-04T18:40:32.000Z"
     },
     {
-      "rank": 7,
+      "rank": 2,
       "id": "qstci8ya2akqdfr6xtc3nynqa",
       "storyPublicId": "e086f6c3-bf88-4034-b10b-8db26c5bc0b4",
       "title": "千问开源 Qwen4-35B-A3B，vLLM 首日支持",
@@ -169,65 +40,157 @@
         "original": "https://huggingface.co/blog/qwen4",
         "story": "https://aihot.news/story/e086f6c3-bf88-4034-b10b-8db26c5bc0b4"
       },
-      "sourceCount": 5,
-      "signalCount": 7,
-      "participantCount": 12,
+      "sourceCount": 7,
+      "signalCount": 24,
+      "participantCount": 31,
       "sourceNames": [
+        "MarkTechPost（RSS）",
+        "The Decoder：AI News（RSS）",
         "X：通义千问 / Qwen (@Alibaba_Qwen)",
         "X：Artificial Analysis (@ArtificialAnlys)",
         "IT之家·人工智能",
         "Hugging Face 官方团队博客",
         "vLLM 官方博客（RSS）"
       ],
-      "latestAt": "2026-12-04T03:13:04.000Z"
+      "latestAt": "2026-12-04T10:50:28.000Z"
+    },
+    {
+      "rank": 3,
+      "id": "ggjutsnq1o0mtfu2i441hgt6i",
+      "storyPublicId": "62b82e67-c663-4fe3-9b0c-ea3ba9098a51",
+      "title": "MiniMax M4 发布：参数口径 3T 与 2.74T 并存",
+      "source": {
+        "name": "MiniMax：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
+        "original": "https://www.minimax.io/blog/m4",
+        "story": "https://aihot.news/story/62b82e67-c663-4fe3-9b0c-ea3ba9098a51"
+      },
+      "sourceCount": 5,
+      "signalCount": 30,
+      "participantCount": 35,
+      "sourceNames": [
+        "公众号：百度智能云（文心）",
+        "MiniMax：Blog（网页）",
+        "MarkTechPost（RSS）",
+        "X：Arena (@arena)",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-04T14:13:47.000Z"
+    },
+    {
+      "rank": 4,
+      "id": "yyd2gojnyx854l0x6zjzmgrq4",
+      "storyPublicId": "7725a22c-7e48-4d81-a01f-683363dd2322",
+      "title": "OpenAI 提超级智能设限，Anthropic 回应指标争议",
+      "source": {
+        "name": "OpenAI 官网动态"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
+        "original": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "story": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322"
+      },
+      "sourceCount": 2,
+      "signalCount": 13,
+      "participantCount": 15,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Anthropic (@AnthropicAI)"
+      ],
+      "latestAt": "2026-12-05T00:00:51.187Z"
+    },
+    {
+      "rank": 5,
+      "id": "ue0blqhyai2x8i9drjd9qxl82",
+      "storyPublicId": "fe8cb724-4bef-464e-a1c1-297efe93d16d",
+      "title": "美众议院就间谍风险与内控问题问询英伟达",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ue0blqhyai2x8i9drjd9qxl82",
+        "original": "https://x.com/rohanpaul_ai/status/2128289834456490280",
+        "story": "https://aihot.news/story/fe8cb724-4bef-464e-a1c1-297efe93d16d"
+      },
+      "sourceCount": 2,
+      "signalCount": 8,
+      "participantCount": 10,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "TechCrunch：AI（RSS）"
+      ],
+      "latestAt": "2026-12-05T02:36:15.603Z"
+    },
+    {
+      "rank": 6,
+      "id": "ba11d27bcgmgsm9xksm1x4zhm",
+      "storyPublicId": "35ccf47c-0618-48fd-98a5-143cf9655609",
+      "title": "OpenAI 第四季度营收未达内部目标",
+      "source": {
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+        "original": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "story": "https://aihot.news/story/35ccf47c-0618-48fd-98a5-143cf9655609"
+      },
+      "sourceCount": 4,
+      "signalCount": 8,
+      "participantCount": 12,
+      "sourceNames": [
+        "TechCrunch：AI（RSS）",
+        "The Decoder：AI News（RSS）",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-05T00:14:47.000Z"
+    },
+    {
+      "rank": 7,
+      "id": "kxgy74yugh74g5z8n4l9o666x",
+      "storyPublicId": "8eb7845e-9782-4d5e-9117-001e46100ea0",
+      "title": "OpenAI否认P=BQP证明传闻",
+      "source": {
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kxgy74yugh74g5z8n4l9o666x",
+        "original": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+        "story": "https://aihot.news/story/8eb7845e-9782-4d5e-9117-001e46100ea0"
+      },
+      "sourceCount": 1,
+      "signalCount": 7,
+      "participantCount": 8,
+      "sourceNames": [
+        "The Decoder：AI News（RSS）"
+      ],
+      "latestAt": "2026-12-05T10:50:03.000Z"
     },
     {
       "rank": 8,
-      "id": "dtiw8ea9bygosvzwowkagswwi",
-      "storyPublicId": "2463d589-e0e9-4642-b52b-8056a255d3e2",
-      "title": "Meta 发布 Muse Charm 随身 AI 设备，299 美元美国限量开售",
+      "id": "f5lnph7i371gxm8t37btgviwb",
+      "storyPublicId": "e7657c5d-8410-4333-8b81-310637844ff9",
+      "title": "Anthropic 称多数 Claude 模型训练算力低于 10²⁶ FLOPs",
       "source": {
-        "name": "Meta：Newsroom · AI（RSS）"
+        "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/dtiw8ea9bygosvzwowkagswwi",
-        "original": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-        "story": "https://aihot.news/story/2463d589-e0e9-4642-b52b-8056a255d3e2"
+        "aihot": "https://aihot.news/items/f5lnph7i371gxm8t37btgviwb",
+        "original": "https://www.ithome.com/1/037/448.htm",
+        "story": "https://aihot.news/story/e7657c5d-8410-4333-8b81-310637844ff9"
       },
-      "sourceCount": 3,
-      "signalCount": 16,
-      "participantCount": 19,
+      "sourceCount": 1,
+      "signalCount": 7,
+      "participantCount": 8,
       "sourceNames": [
-        "X：Meta Newsroom (@MetaNewsroom)",
-        "IT之家·人工智能",
-        "The Decoder：AI News（RSS）"
+        "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-03T16:54:25.000Z"
+      "latestAt": "2026-12-05T07:16:41.923Z"
     },
     {
       "rank": 9,
-      "id": "ozkgyrhgjproaq8kp1mpin5gf",
-      "storyPublicId": "8c2d62ab-5ea6-49e2-9a3c-010dafdd0523",
-      "title": "Anthropic格密码论文引多方回应：现有加密仍安全",
-      "source": {
-        "name": "Cloudflare AI 博客"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
-        "original": "https://blog.cloudflare.com/pq-is-still-safe/",
-        "story": "https://aihot.news/story/8c2d62ab-5ea6-49e2-9a3c-010dafdd0523"
-      },
-      "sourceCount": 2,
-      "signalCount": 15,
-      "participantCount": 17,
-      "sourceNames": [
-        "X：indigo (@indigox)",
-        "X：Rohan Paul (@rohanpaul_ai)"
-      ],
-      "latestAt": "2026-12-03T07:19:23.000Z"
-    },
-    {
-      "rank": 10,
       "id": "xvlhbknjgzhvl3zpfxr3qsa0t",
       "storyPublicId": "47d77e42-44f0-4930-aa40-77e8a9b80a9e",
       "title": "Cognition融资超30亿美元，估值780亿",
@@ -239,16 +202,36 @@
         "original": "https://cognition.com/blog/cognition-at-78b",
         "story": "https://aihot.news/story/47d77e42-44f0-4930-aa40-77e8a9b80a9e"
       },
-      "sourceCount": 4,
-      "signalCount": 7,
-      "participantCount": 11,
+      "sourceCount": 3,
+      "signalCount": 12,
+      "participantCount": 15,
       "sourceNames": [
         "X：Rohan Paul (@rohanpaul_ai)",
         "X：Karina Nguyen（@karinanguyen）",
-        "X：Cognition (@cognition)",
-        "Cognition 模型 / Devin 博客（网页）"
+        "X：Cognition (@cognition)"
       ],
       "latestAt": "2026-12-03T21:59:25.000Z"
+    },
+    {
+      "rank": 10,
+      "id": "gl70gx9orxemwdbi2v4nj3j86",
+      "storyPublicId": "b45e61db-deda-4dda-8dc2-37d692af63b7",
+      "title": "DeepSeek发布AI风险管理政策，设三级发布标准",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/gl70gx9orxemwdbi2v4nj3j86",
+        "original": "https://www.ithome.com/1/036/622.htm",
+        "story": "https://aihot.news/story/b45e61db-deda-4dda-8dc2-37d692af63b7"
+      },
+      "sourceCount": 1,
+      "signalCount": 13,
+      "participantCount": 14,
+      "sourceNames": [
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-03T13:47:50.373Z"
     }
   ]
 }
