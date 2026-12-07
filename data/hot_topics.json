@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:45:13.996733+00:00",
+  "updatedAt": "2026-12-07T13:08:20.772773+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
@@ -17,8 +17,8 @@
         "story": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8"
       },
       "sourceCount": 7,
-      "signalCount": 29,
-      "participantCount": 36,
+      "signalCount": 35,
+      "participantCount": 42,
       "sourceNames": [
         "IT之家·人工智能",
         "X：Rohan Paul (@rohanpaul_ai)",
@@ -32,31 +32,73 @@
     },
     {
       "rank": 2,
-      "id": "yyd2gojnyx854l0x6zjzmgrq4",
-      "storyPublicId": "7725a22c-7e48-4d81-a01f-683363dd2322",
-      "title": "OpenAI 提超级智能设限，Anthropic 回应指标争议",
+      "id": "grgwbls2gm409v4vnzh5el8g9",
+      "storyPublicId": "783a227a-7ddc-428b-a062-7cec63461f92",
+      "title": "OpenAI叫停AI攻解密码，NSA拟议行业限制",
       "source": {
-        "name": "OpenAI 官网动态"
+        "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
-        "original": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "story": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322"
+        "aihot": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+        "original": "https://www.ithome.com/1/037/798.htm",
+        "story": "https://aihot.news/story/783a227a-7ddc-428b-a062-7cec63461f92"
       },
-      "sourceCount": 5,
-      "signalCount": 23,
-      "participantCount": 28,
+      "sourceCount": 3,
+      "signalCount": 14,
+      "participantCount": 17,
       "sourceNames": [
-        "X：Jakub Pachocki（OpenAI 首席科学家，@merettm）",
         "The Decoder：AI News（RSS）",
-        "IT之家·人工智能",
         "X：Rohan Paul (@rohanpaul_ai)",
-        "X：Anthropic (@AnthropicAI)"
+        "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-05T18:31:08.000Z"
+      "latestAt": "2026-12-07T09:37:20.000Z"
     },
     {
       "rank": 3,
+      "id": "v8ll2kxqcobo35vsfut7bu42i",
+      "storyPublicId": "03c0909d-80e6-4593-803c-f10a5af664bd",
+      "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
+      "source": {
+        "name": "Dario Amodei：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
+        "original": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "story": "https://aihot.news/story/03c0909d-80e6-4593-803c-f10a5af664bd"
+      },
+      "sourceCount": 2,
+      "signalCount": 8,
+      "participantCount": 10,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Dario Amodei (@DarioAmodei)"
+      ],
+      "latestAt": "2026-12-07T06:45:15.360Z"
+    },
+    {
+      "rank": 4,
+      "id": "dca5i910zydopbmuirys7ldcs",
+      "storyPublicId": "6aee7ad5-bc18-4d79-a78a-03cb81430b61",
+      "title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
+      "source": {
+        "name": "公众号：MiniMax（稀宇科技）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/dca5i910zydopbmuirys7ldcs",
+        "original": "https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A",
+        "story": "https://aihot.news/story/6aee7ad5-bc18-4d79-a78a-03cb81430b61"
+      },
+      "sourceCount": 2,
+      "signalCount": 10,
+      "participantCount": 12,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "MiniMax：Blog（网页）"
+      ],
+      "latestAt": "2026-12-07T07:03:27.610Z"
+    },
+    {
+      "rank": 5,
       "id": "bu8jma3ghjjq0xdgfav3492ez",
       "storyPublicId": "b2cfd94e-3e8f-4658-8040-eb4250e02ef2",
       "title": "谷歌Antigravity周活破500万，将重置Gemini额度",
@@ -69,8 +111,8 @@
         "story": "https://aihot.news/story/b2cfd94e-3e8f-4658-8040-eb4250e02ef2"
       },
       "sourceCount": 2,
-      "signalCount": 11,
-      "participantCount": 13,
+      "signalCount": 12,
+      "participantCount": 14,
       "sourceNames": [
         "IT之家·人工智能",
         "X：Sundar Pichai (@sundarpichai)"
@@ -78,159 +120,116 @@
       "latestAt": "2026-12-06T06:52:46.347Z"
     },
     {
-      "rank": 4,
-      "id": "ue0blqhyai2x8i9drjd9qxl82",
-      "storyPublicId": "fe8cb724-4bef-464e-a1c1-297efe93d16d",
-      "title": "美众议院就间谍风险与内控问题问询英伟达",
+      "rank": 6,
+      "id": "kidb5bdkw1516h4efq5mu3n0u",
+      "storyPublicId": "376e8c42-9b9c-471b-9a0a-a971c6524dd3",
+      "title": "摩尔线程交付2万卡GPU智算集群并点亮",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kidb5bdkw1516h4efq5mu3n0u",
+        "original": "https://www.ithome.com/1/037/721.htm",
+        "story": "https://aihot.news/story/376e8c42-9b9c-471b-9a0a-a971c6524dd3"
+      },
+      "sourceCount": 1,
+      "signalCount": 6,
+      "participantCount": 7,
+      "sourceNames": [
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-06T09:48:22.053Z"
+    },
+    {
+      "rank": 7,
+      "id": "mo8p5a9tsxyvnrg1sfk1n6cw1",
+      "storyPublicId": "25f73205-303f-4cab-8f7c-41eae35496fb",
+      "title": "FBI警告AI代理自动化攻击政府网络",
       "source": {
         "name": "X：Rohan Paul (@rohanpaul_ai)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/ue0blqhyai2x8i9drjd9qxl82",
-        "original": "https://x.com/rohanpaul_ai/status/2128289834456490280",
-        "story": "https://aihot.news/story/fe8cb724-4bef-464e-a1c1-297efe93d16d"
+        "aihot": "https://aihot.news/items/mo8p5a9tsxyvnrg1sfk1n6cw1",
+        "original": "https://x.com/rohanpaul_ai/status/2129347254423306708",
+        "story": "https://aihot.news/story/25f73205-303f-4cab-8f7c-41eae35496fb"
       },
       "sourceCount": 2,
-      "signalCount": 10,
-      "participantCount": 12,
+      "signalCount": 5,
+      "participantCount": 7,
       "sourceNames": [
         "IT之家·人工智能",
-        "TechCrunch：AI（RSS）"
+        "X：Rohan Paul (@rohanpaul_ai)"
       ],
-      "latestAt": "2026-12-05T02:36:15.603Z"
-    },
-    {
-      "rank": 5,
-      "id": "cc1p2j1dx1k573a6bcekhtvix",
-      "storyPublicId": "8eb7845e-9782-4d5e-9117-001e46100ea0",
-      "title": "OpenAI否认已证明P=BQP传闻",
-      "source": {
-        "name": "X：Mark Chen（OpenAI 首席研究官，@markchen90）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/cc1p2j1dx1k573a6bcekhtvix",
-        "original": "https://x.com/markchen90/status/2129032404861907422",
-        "story": "https://aihot.news/story/8eb7845e-9782-4d5e-9117-001e46100ea0"
-      },
-      "sourceCount": 2,
-      "signalCount": 11,
-      "participantCount": 13,
-      "sourceNames": [
-        "The Decoder：AI News（RSS）",
-        "X：Mark Chen（OpenAI 首席研究官，@markchen90）"
-      ],
-      "latestAt": "2026-12-05T10:50:03.000Z"
-    },
-    {
-      "rank": 6,
-      "id": "ro5394tuiufwbssde54u4s9qq",
-      "storyPublicId": "8fe2489d-beca-4c1f-be65-1ba42112a42f",
-      "title": "OpenAI称模型证伪光滑四维庞加莱猜想，评审未完成",
-      "source": {
-        "name": "The Decoder：AI News（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/ro5394tuiufwbssde54u4s9qq",
-        "original": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
-        "story": "https://aihot.news/story/8fe2489d-beca-4c1f-be65-1ba42112a42f"
-      },
-      "sourceCount": 1,
-      "signalCount": 8,
-      "participantCount": 9,
-      "sourceNames": [
-        "The Decoder：AI News（RSS）"
-      ],
-      "latestAt": "2026-12-06T09:57:43.000Z"
-    },
-    {
-      "rank": 7,
-      "id": "dc1hnvve5qwfme72tu6bjuwdh",
-      "storyPublicId": "e111ede8-ce2f-4f96-b649-2c280406507e",
-      "title": "黄仁勋复任后赴国会作证，承认芯片转运中国",
-      "source": {
-        "name": "TechCrunch：AI（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
-        "original": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-        "story": "https://aihot.news/story/e111ede8-ce2f-4f96-b649-2c280406507e"
-      },
-      "sourceCount": 2,
-      "signalCount": 12,
-      "participantCount": 14,
-      "sourceNames": [
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "Big Technology（热点 RSS）"
-      ],
-      "latestAt": "2026-12-04T18:40:32.000Z"
+      "latestAt": "2026-12-07T02:28:08.707Z"
     },
     {
       "rank": 8,
-      "id": "uihu4j2upzn51ixs59x99djmb",
-      "storyPublicId": "3b1b4db4-c680-44b8-a647-fd452104abb3",
-      "title": "Chrome 2027年3月起停信ECDSA P-256证书链",
+      "id": "gi892ju8mfhweem34r0xw0i8g",
+      "storyPublicId": "00823491-6786-4ea8-9d3c-11d3cc4fad6a",
+      "title": "MiniMax开源MFlashKV：KV缓存卸载SSD，M4吞吐提升39%",
       "source": {
-        "name": "The Decoder：AI News（RSS）"
+        "name": "MiniMax GitHub"
       },
       "links": {
-        "aihot": "https://aihot.news/items/uihu4j2upzn51ixs59x99djmb",
-        "original": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
-        "story": "https://aihot.news/story/3b1b4db4-c680-44b8-a647-fd452104abb3"
+        "aihot": "https://aihot.news/items/gi892ju8mfhweem34r0xw0i8g",
+        "original": "https://github.com/MiniMax-AI/MFlashKV",
+        "story": "https://aihot.news/story/00823491-6786-4ea8-9d3c-11d3cc4fad6a"
       },
       "sourceCount": 1,
-      "signalCount": 8,
-      "participantCount": 9,
+      "signalCount": 4,
+      "participantCount": 5,
       "sourceNames": [
-        "The Decoder：AI News（RSS）"
+        "X：MiniMax (@MiniMax_AI)"
       ],
-      "latestAt": "2026-12-04T12:21:26.000Z"
+      "latestAt": "2026-12-07T03:35:51.000Z"
     },
     {
       "rank": 9,
-      "id": "koo5c1eny6cmgc97to2pp1v0d",
-      "storyPublicId": "2f7c910a-55ed-4d71-8ab8-531ca6fb43d4",
-      "title": "Gemini API 累计处理 100 万亿 Neon tokens",
+      "id": "yyd2gojnyx854l0x6zjzmgrq4",
+      "storyPublicId": "7725a22c-7e48-4d81-a01f-683363dd2322",
+      "title": "OpenAI 与 Anthropic 就超级智能限速指标交锋",
       "source": {
-        "name": "X：Sundar Pichai (@sundarpichai)"
+        "name": "OpenAI 官网动态"
       },
       "links": {
-        "aihot": "https://aihot.news/items/koo5c1eny6cmgc97to2pp1v0d",
-        "original": "https://x.com/sundarpichai/status/2129009868380279120",
-        "story": "https://aihot.news/story/2f7c910a-55ed-4d71-8ab8-531ca6fb43d4"
+        "aihot": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
+        "original": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "story": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322"
       },
       "sourceCount": 3,
       "signalCount": 6,
       "participantCount": 9,
       "sourceNames": [
-        "X：Francois Chollet (@fchollet)",
-        "X：Logan Kilpatrick (@OfficialLoganK)",
-        "X：Sundar Pichai (@sundarpichai)"
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "X：Jakub Pachocki（OpenAI 首席科学家，@merettm）",
+        "The Decoder：AI News（RSS）"
       ],
-      "latestAt": "2026-12-05T21:06:52.000Z"
+      "latestAt": "2026-12-06T19:58:37.000Z"
     },
     {
       "rank": 10,
-      "id": "f1bra9wacqplyry74h709o3u7",
+      "id": "t8i5y93eswhnsvizx4fpohrm6",
       "storyPublicId": "0b9e608e-410f-42c5-9d41-3bcfdeb3f2d8",
       "title": "YouTube 将纯 AI 音乐排除出 Premium 分成",
       "source": {
-        "name": "TechCrunch：AI（RSS）"
+        "name": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/f1bra9wacqplyry74h709o3u7",
-        "original": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "aihot": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
+        "original": "https://x.com/mustafasuleyman/status/2129628585657094295",
         "story": "https://aihot.news/story/0b9e608e-410f-42c5-9d41-3bcfdeb3f2d8"
       },
-      "sourceCount": 4,
-      "signalCount": 5,
-      "participantCount": 9,
+      "sourceCount": 5,
+      "signalCount": 3,
+      "participantCount": 8,
       "sourceNames": [
+        "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+        "The Verge：AI（RSS）",
         "X：Rohan Paul (@rohanpaul_ai)",
         "TechCrunch：AI（RSS）",
-        "The Decoder：AI News（RSS）",
-        "IT之家·人工智能"
+        "The Decoder：AI News（RSS）"
       ],
-      "latestAt": "2026-12-05T22:44:56.000Z"
+      "latestAt": "2026-12-06T17:26:36.000Z"
     }
   ]
 }
