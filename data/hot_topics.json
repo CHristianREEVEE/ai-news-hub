@@ -1,37 +1,79 @@
 {
-  "updatedAt": "2026-12-07T13:08:20.772773+00:00",
+  "updatedAt": "2026-12-08T14:14:49.704762+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "id": "ujdegcwcs84zpwby1npilkvrb",
-      "storyPublicId": "9c67dafc-5476-4894-b0bc-1fbff7cf74b8",
-      "title": "八家科技公司支持后量子密码迁移，OpenAI与Anthropic披露模型发现密码学弱点",
+      "id": "exp4qrc72ifc6w7ugzvi5gdud",
+      "storyPublicId": "7e51a462-98ec-4a76-b897-73e6d59aeef1",
+      "title": "阿里 HappyWan 上线多平台，fal 推 Prime 版并限时免费",
       "source": {
-        "name": "Anthropic：Newsroom（网页）"
+        "name": "公众号：千问APP（阿里）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
-        "original": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "story": "https://aihot.news/story/9c67dafc-5476-4894-b0bc-1fbff7cf74b8"
+        "aihot": "https://aihot.news/items/exp4qrc72ifc6w7ugzvi5gdud",
+        "original": "https://mp.weixin.qq.com/s/d-JfICK7SPuEhXt7XyaciQ",
+        "story": "https://aihot.news/story/7e51a462-98ec-4a76-b897-73e6d59aeef1"
       },
-      "sourceCount": 7,
-      "signalCount": 35,
-      "participantCount": 42,
+      "sourceCount": 4,
+      "signalCount": 23,
+      "participantCount": 27,
       "sourceNames": [
+        "X：HappyWan (@HappyWanAI)",
+        "公众号：昆仑万维（天工）",
         "IT之家·人工智能",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "The Decoder：AI News（RSS）",
-        "The Verge：AI（RSS）",
-        "Simon Willison 博客",
-        "X：Mark Chen（OpenAI 首席研究官，@markchen90）",
-        "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+        "X：fal (@fal)"
       ],
-      "latestAt": "2026-12-05T22:48:03.080Z"
+      "latestAt": "2026-12-08T12:04:08.000Z"
     },
     {
       "rank": 2,
+      "id": "mcm7qewp2b14pnvajpi3duesb",
+      "storyPublicId": "8ea1273a-b8a6-4849-9f0a-f83f19882ece",
+      "title": "OpenAI、Nvidia、Microsoft、Notion 发起智能体互通计划",
+      "source": {
+        "name": "The Verge：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/mcm7qewp2b14pnvajpi3duesb",
+        "original": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "story": "https://aihot.news/story/8ea1273a-b8a6-4849-9f0a-f83f19882ece"
+      },
+      "sourceCount": 3,
+      "signalCount": 14,
+      "participantCount": 17,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "The Verge：AI（RSS）"
+      ],
+      "latestAt": "2026-12-08T00:05:55.817Z"
+    },
+    {
+      "rank": 3,
+      "id": "i17j0mckx06vcsne81pwhbwht",
+      "storyPublicId": "38b1505c-6140-4faf-9bdf-b186d6ed6af6",
+      "title": "特斯拉与SpaceX因估值分歧终止合并谈判",
+      "source": {
+        "name": "TechCrunch：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/i17j0mckx06vcsne81pwhbwht",
+        "original": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+        "story": "https://aihot.news/story/38b1505c-6140-4faf-9bdf-b186d6ed6af6"
+      },
+      "sourceCount": 2,
+      "signalCount": 15,
+      "participantCount": 17,
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "TechCrunch：AI（RSS）"
+      ],
+      "latestAt": "2026-12-07T20:06:11.000Z"
+    },
+    {
+      "rank": 4,
       "id": "grgwbls2gm409v4vnzh5el8g9",
       "storyPublicId": "783a227a-7ddc-428b-a062-7cec63461f92",
       "title": "OpenAI叫停AI攻解密码，NSA拟议行业限制",
@@ -44,17 +86,107 @@
         "story": "https://aihot.news/story/783a227a-7ddc-428b-a062-7cec63461f92"
       },
       "sourceCount": 3,
-      "signalCount": 14,
-      "participantCount": 17,
+      "signalCount": 17,
+      "participantCount": 20,
       "sourceNames": [
-        "The Decoder：AI News（RSS）",
         "X：Rohan Paul (@rohanpaul_ai)",
+        "The Decoder：AI News（RSS）",
         "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-07T09:37:20.000Z"
+      "latestAt": "2026-12-08T06:56:00.000Z"
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "id": "vyidfimzzdlvaggg5j3inpio8",
+      "storyPublicId": "56f8f4e4-955e-4b3d-9a6d-00088b720908",
+      "title": "数学家称借助Claude证明abc猜想",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/vyidfimzzdlvaggg5j3inpio8",
+        "original": "https://x.com/rohanpaul_ai/status/2130142830475788675",
+        "story": "https://aihot.news/story/56f8f4e4-955e-4b3d-9a6d-00088b720908"
+      },
+      "sourceCount": 1,
+      "signalCount": 11,
+      "participantCount": 12,
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)"
+      ],
+      "latestAt": "2026-12-08T03:30:01.000Z"
+    },
+    {
+      "rank": 6,
+      "id": "hnd22inik5hmn1ydr5uu1bzm5",
+      "storyPublicId": "64c83a56-c894-4eee-a50f-fe157651ab42",
+      "title": "Suno公布AI音乐变现原则，将推人类创作标识",
+      "source": {
+        "name": "Suno：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5",
+        "original": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+        "story": "https://aihot.news/story/64c83a56-c894-4eee-a50f-fe157651ab42"
+      },
+      "sourceCount": 5,
+      "signalCount": 6,
+      "participantCount": 11,
+      "sourceNames": [
+        "The Decoder：AI News（RSS）",
+        "IT之家·人工智能",
+        "X：Suno (@suno)",
+        "TechCrunch：AI（RSS）",
+        "Suno：Blog（网页）"
+      ],
+      "latestAt": "2026-12-08T08:52:05.000Z"
+    },
+    {
+      "rank": 7,
+      "id": "kwznnzlh7yfhqjwc45u575o69",
+      "storyPublicId": "f1405ab5-c5b4-4152-ad3b-b369c7e786a4",
+      "title": "Meta 的 Muse 智能体扩展至欧盟与瑞士",
+      "source": {
+        "name": "X：Muse（Meta 个人智能体官方号） (@Muse)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kwznnzlh7yfhqjwc45u575o69",
+        "original": "https://x.com/Muse/status/2129940740986098044",
+        "story": "https://aihot.news/story/f1405ab5-c5b4-4152-ad3b-b369c7e786a4"
+      },
+      "sourceCount": 3,
+      "signalCount": 10,
+      "participantCount": 13,
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "X：David Singleton（Meta MSL 工程副总裁，Muse） (@dps)",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-07T19:11:09.000Z"
+    },
+    {
+      "rank": 8,
+      "id": "vt5jfvqcrsnuf3kgqdgewilx7",
+      "storyPublicId": "468e7452-5e67-4a4a-96e3-426221739601",
+      "title": "纽约时报起诉SpaceX用其文章训练Grok",
+      "source": {
+        "name": "The Verge：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/vt5jfvqcrsnuf3kgqdgewilx7",
+        "original": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "story": "https://aihot.news/story/468e7452-5e67-4a4a-96e3-426221739601"
+      },
+      "sourceCount": 1,
+      "signalCount": 7,
+      "participantCount": 8,
+      "sourceNames": [
+        "The Verge：AI（RSS）"
+      ],
+      "latestAt": "2026-12-08T11:35:34.000Z"
+    },
+    {
+      "rank": 9,
       "id": "v8ll2kxqcobo35vsfut7bu42i",
       "storyPublicId": "03c0909d-80e6-4593-803c-f10a5af664bd",
       "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
@@ -66,170 +198,39 @@
         "original": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
         "story": "https://aihot.news/story/03c0909d-80e6-4593-803c-f10a5af664bd"
       },
-      "sourceCount": 2,
-      "signalCount": 8,
-      "participantCount": 10,
+      "sourceCount": 3,
+      "signalCount": 11,
+      "participantCount": 14,
       "sourceNames": [
+        "The Decoder：AI News（RSS）",
         "IT之家·人工智能",
         "X：Dario Amodei (@DarioAmodei)"
       ],
-      "latestAt": "2026-12-07T06:45:15.360Z"
-    },
-    {
-      "rank": 4,
-      "id": "dca5i910zydopbmuirys7ldcs",
-      "storyPublicId": "6aee7ad5-bc18-4d79-a78a-03cb81430b61",
-      "title": "MiniMax闫俊杰称M4重回前沿，内部评分仅50分",
-      "source": {
-        "name": "公众号：MiniMax（稀宇科技）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/dca5i910zydopbmuirys7ldcs",
-        "original": "https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A",
-        "story": "https://aihot.news/story/6aee7ad5-bc18-4d79-a78a-03cb81430b61"
-      },
-      "sourceCount": 2,
-      "signalCount": 10,
-      "participantCount": 12,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "MiniMax：Blog（网页）"
-      ],
-      "latestAt": "2026-12-07T07:03:27.610Z"
-    },
-    {
-      "rank": 5,
-      "id": "bu8jma3ghjjq0xdgfav3492ez",
-      "storyPublicId": "b2cfd94e-3e8f-4658-8040-eb4250e02ef2",
-      "title": "谷歌Antigravity周活破500万，将重置Gemini额度",
-      "source": {
-        "name": "X：Sundar Pichai (@sundarpichai)"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/bu8jma3ghjjq0xdgfav3492ez",
-        "original": "https://x.com/sundarpichai/status/2129340863381942277",
-        "story": "https://aihot.news/story/b2cfd94e-3e8f-4658-8040-eb4250e02ef2"
-      },
-      "sourceCount": 2,
-      "signalCount": 12,
-      "participantCount": 14,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "X：Sundar Pichai (@sundarpichai)"
-      ],
-      "latestAt": "2026-12-06T06:52:46.347Z"
-    },
-    {
-      "rank": 6,
-      "id": "kidb5bdkw1516h4efq5mu3n0u",
-      "storyPublicId": "376e8c42-9b9c-471b-9a0a-a971c6524dd3",
-      "title": "摩尔线程交付2万卡GPU智算集群并点亮",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/kidb5bdkw1516h4efq5mu3n0u",
-        "original": "https://www.ithome.com/1/037/721.htm",
-        "story": "https://aihot.news/story/376e8c42-9b9c-471b-9a0a-a971c6524dd3"
-      },
-      "sourceCount": 1,
-      "signalCount": 6,
-      "participantCount": 7,
-      "sourceNames": [
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-06T09:48:22.053Z"
-    },
-    {
-      "rank": 7,
-      "id": "mo8p5a9tsxyvnrg1sfk1n6cw1",
-      "storyPublicId": "25f73205-303f-4cab-8f7c-41eae35496fb",
-      "title": "FBI警告AI代理自动化攻击政府网络",
-      "source": {
-        "name": "X：Rohan Paul (@rohanpaul_ai)"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/mo8p5a9tsxyvnrg1sfk1n6cw1",
-        "original": "https://x.com/rohanpaul_ai/status/2129347254423306708",
-        "story": "https://aihot.news/story/25f73205-303f-4cab-8f7c-41eae35496fb"
-      },
-      "sourceCount": 2,
-      "signalCount": 5,
-      "participantCount": 7,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "X：Rohan Paul (@rohanpaul_ai)"
-      ],
-      "latestAt": "2026-12-07T02:28:08.707Z"
-    },
-    {
-      "rank": 8,
-      "id": "gi892ju8mfhweem34r0xw0i8g",
-      "storyPublicId": "00823491-6786-4ea8-9d3c-11d3cc4fad6a",
-      "title": "MiniMax开源MFlashKV：KV缓存卸载SSD，M4吞吐提升39%",
-      "source": {
-        "name": "MiniMax GitHub"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/gi892ju8mfhweem34r0xw0i8g",
-        "original": "https://github.com/MiniMax-AI/MFlashKV",
-        "story": "https://aihot.news/story/00823491-6786-4ea8-9d3c-11d3cc4fad6a"
-      },
-      "sourceCount": 1,
-      "signalCount": 4,
-      "participantCount": 5,
-      "sourceNames": [
-        "X：MiniMax (@MiniMax_AI)"
-      ],
-      "latestAt": "2026-12-07T03:35:51.000Z"
-    },
-    {
-      "rank": 9,
-      "id": "yyd2gojnyx854l0x6zjzmgrq4",
-      "storyPublicId": "7725a22c-7e48-4d81-a01f-683363dd2322",
-      "title": "OpenAI 与 Anthropic 就超级智能限速指标交锋",
-      "source": {
-        "name": "OpenAI 官网动态"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
-        "original": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "story": "https://aihot.news/story/7725a22c-7e48-4d81-a01f-683363dd2322"
-      },
-      "sourceCount": 3,
-      "signalCount": 6,
-      "participantCount": 9,
-      "sourceNames": [
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "X：Jakub Pachocki（OpenAI 首席科学家，@merettm）",
-        "The Decoder：AI News（RSS）"
-      ],
-      "latestAt": "2026-12-06T19:58:37.000Z"
+      "latestAt": "2026-12-07T16:09:36.000Z"
     },
     {
       "rank": 10,
-      "id": "t8i5y93eswhnsvizx4fpohrm6",
-      "storyPublicId": "0b9e608e-410f-42c5-9d41-3bcfdeb3f2d8",
-      "title": "YouTube 将纯 AI 音乐排除出 Premium 分成",
+      "id": "qvprffe1x0xoni5ckyrohd7fa",
+      "storyPublicId": "f6a01761-3ed9-4ece-9505-2d2b2f708cf4",
+      "title": "Cohere开源发布Transcribe 2及Nano转录模型",
       "source": {
-        "name": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)"
+        "name": "X：Cohere（@cohere）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
-        "original": "https://x.com/mustafasuleyman/status/2129628585657094295",
-        "story": "https://aihot.news/story/0b9e608e-410f-42c5-9d41-3bcfdeb3f2d8"
+        "aihot": "https://aihot.news/items/qvprffe1x0xoni5ckyrohd7fa",
+        "original": "https://x.com/cohere/status/2129946885452615697",
+        "story": "https://aihot.news/story/f6a01761-3ed9-4ece-9505-2d2b2f708cf4"
       },
-      "sourceCount": 5,
-      "signalCount": 3,
-      "participantCount": 8,
+      "sourceCount": 4,
+      "signalCount": 5,
+      "participantCount": 9,
       "sourceNames": [
-        "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
-        "The Verge：AI（RSS）",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "TechCrunch：AI（RSS）",
-        "The Decoder：AI News（RSS）"
+        "Simon Willison 博客",
+        "The Decoder：AI News（RSS）",
+        "X：Cohere（@cohere）",
+        "TechCrunch：AI（RSS）"
       ],
-      "latestAt": "2026-12-06T17:26:36.000Z"
+      "latestAt": "2026-12-07T21:46:56.000Z"
     }
   ]
 }
