@@ -1,10 +1,112 @@
 {
-  "updatedAt": "2026-12-08T14:14:49.704762+00:00",
+  "updatedAt": "2026-12-09T16:27:27.191069+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
     {
       "rank": 1,
+      "id": "ird94foverpioc7i9ypcc8lop",
+      "storyPublicId": "16dd47d6-f3a4-4a35-8b23-0b879de7295f",
+      "title": "Google 发布 Nano Banana 3，主打分层精准编辑",
+      "source": {
+        "name": "Google DeepMind：Blog（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+        "original": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "story": "https://aihot.news/story/16dd47d6-f3a4-4a35-8b23-0b879de7295f"
+      },
+      "sourceCount": 11,
+      "signalCount": 69,
+      "participantCount": 80,
+      "sourceNames": [
+        "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
+        "X：Higgsfield AI (@higgsfield)",
+        "公众号：数字生命卡兹克",
+        "IT之家·人工智能",
+        "The Decoder：AI News（RSS）",
+        "X：fal (@fal)",
+        "Ars Technica：AI（RSS）",
+        "X：Ammaar Reshi (@ammaar)"
+      ],
+      "latestAt": "2026-12-09T13:30:04.000Z"
+    },
+    {
+      "rank": 2,
+      "id": "mdnbpchto936h3xvw6ocp92r1",
+      "storyPublicId": "d4c61ac4-1a2b-4e9f-99dd-57cd09340b6e",
+      "title": "Anthropic 禁止用 Claude 破解主流密码学",
+      "source": {
+        "name": "TechCrunch：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/mdnbpchto936h3xvw6ocp92r1",
+        "original": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "story": "https://aihot.news/story/d4c61ac4-1a2b-4e9f-99dd-57cd09340b6e"
+      },
+      "sourceCount": 5,
+      "signalCount": 23,
+      "participantCount": 28,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "The Verge：AI（RSS）",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "TechCrunch：AI（RSS）",
+        "Simon Willison 博客"
+      ],
+      "latestAt": "2026-12-08T22:47:21.450Z"
+    },
+    {
+      "rank": 3,
+      "id": "lnyv9zrzkr45ruc04y4c8043i",
+      "storyPublicId": "d7df498b-22be-4c46-b508-9c9abd2be5fd",
+      "title": "Claude 五小时发现新矮行星候选体",
+      "source": {
+        "name": "Anthropic：Research（发表成果 · 网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
+        "original": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+        "story": "https://aihot.news/story/d7df498b-22be-4c46-b508-9c9abd2be5fd"
+      },
+      "sourceCount": 3,
+      "signalCount": 18,
+      "participantCount": 21,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "X：Anthropic (@AnthropicAI)"
+      ],
+      "latestAt": "2026-12-09T02:11:00.570Z"
+    },
+    {
+      "rank": 4,
+      "id": "t4ph7ttikklrnxeku0mdrsh6q",
+      "storyPublicId": "0b9b12d4-a927-443a-b6d6-dba708e3bfb2",
+      "title": "Tinsel Alpha 揭晓为 Meta Muse Ember 1.1",
+      "source": {
+        "name": "Meta AI：Research Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
+        "original": "https://research.meta.ai/blog/muse-ember-1-1",
+        "story": "https://aihot.news/story/0b9b12d4-a927-443a-b6d6-dba708e3bfb2"
+      },
+      "sourceCount": 6,
+      "signalCount": 16,
+      "participantCount": 22,
+      "sourceNames": [
+        "MarkTechPost（RSS）",
+        "IT之家·人工智能",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "X：Arena (@arena)",
+        "X：AI at Meta (@AIatMeta)",
+        "Vercel AI 动态"
+      ],
+      "latestAt": "2026-12-09T12:11:22.000Z"
+    },
+    {
+      "rank": 5,
       "id": "exp4qrc72ifc6w7ugzvi5gdud",
       "storyPublicId": "7e51a462-98ec-4a76-b897-73e6d59aeef1",
       "title": "阿里 HappyWan 上线多平台，fal 推 Prime 版并限时免费",
@@ -17,8 +119,8 @@
         "story": "https://aihot.news/story/7e51a462-98ec-4a76-b897-73e6d59aeef1"
       },
       "sourceCount": 4,
-      "signalCount": 23,
-      "participantCount": 27,
+      "signalCount": 22,
+      "participantCount": 26,
       "sourceNames": [
         "X：HappyWan (@HappyWanAI)",
         "公众号：昆仑万维（天工）",
@@ -28,7 +130,34 @@
       "latestAt": "2026-12-08T12:04:08.000Z"
     },
     {
-      "rank": 2,
+      "rank": 6,
+      "id": "a5tj9xg0iw7j3or9y56gx2xv4",
+      "storyPublicId": "84abef63-dacc-42d0-898b-6a9b13aae268",
+      "title": "微软发布AI安全白皮书，呼吁国会2027年上半年立法",
+      "source": {
+        "name": "Microsoft AI：官方博客（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
+        "original": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
+        "story": "https://aihot.news/story/84abef63-dacc-42d0-898b-6a9b13aae268"
+      },
+      "sourceCount": 7,
+      "signalCount": 10,
+      "participantCount": 17,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "TechCrunch：AI（RSS）",
+        "Ars Technica：AI（RSS）",
+        "The Verge：AI（RSS）",
+        "Microsoft AI：官方博客（RSS）",
+        "X：Satya Nadella (@satyanadella)"
+      ],
+      "latestAt": "2026-12-09T06:40:05.250Z"
+    },
+    {
+      "rank": 7,
       "id": "mcm7qewp2b14pnvajpi3duesb",
       "storyPublicId": "8ea1273a-b8a6-4849-9f0a-f83f19882ece",
       "title": "OpenAI、Nvidia、Microsoft、Notion 发起智能体互通计划",
@@ -41,8 +170,8 @@
         "story": "https://aihot.news/story/8ea1273a-b8a6-4849-9f0a-f83f19882ece"
       },
       "sourceCount": 3,
-      "signalCount": 14,
-      "participantCount": 17,
+      "signalCount": 17,
+      "participantCount": 20,
       "sourceNames": [
         "IT之家·人工智能",
         "X：Rohan Paul (@rohanpaul_ai)",
@@ -51,186 +180,70 @@
       "latestAt": "2026-12-08T00:05:55.817Z"
     },
     {
-      "rank": 3,
-      "id": "i17j0mckx06vcsne81pwhbwht",
-      "storyPublicId": "38b1505c-6140-4faf-9bdf-b186d6ed6af6",
-      "title": "特斯拉与SpaceX因估值分歧终止合并谈判",
+      "rank": 8,
+      "id": "shfdmd5ct7p4gp5mgj58pfcnd",
+      "storyPublicId": "c70e72b8-3e63-404c-908b-710642ed14eb",
+      "title": "谷歌全球上线企业版 Gemini 智能体，可调用竞品模型",
       "source": {
-        "name": "TechCrunch：AI（RSS）"
+        "name": "The Verge：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/i17j0mckx06vcsne81pwhbwht",
-        "original": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-        "story": "https://aihot.news/story/38b1505c-6140-4faf-9bdf-b186d6ed6af6"
-      },
-      "sourceCount": 2,
-      "signalCount": 15,
-      "participantCount": 17,
-      "sourceNames": [
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "TechCrunch：AI（RSS）"
-      ],
-      "latestAt": "2026-12-07T20:06:11.000Z"
-    },
-    {
-      "rank": 4,
-      "id": "grgwbls2gm409v4vnzh5el8g9",
-      "storyPublicId": "783a227a-7ddc-428b-a062-7cec63461f92",
-      "title": "OpenAI叫停AI攻解密码，NSA拟议行业限制",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-        "original": "https://www.ithome.com/1/037/798.htm",
-        "story": "https://aihot.news/story/783a227a-7ddc-428b-a062-7cec63461f92"
+        "aihot": "https://aihot.news/items/shfdmd5ct7p4gp5mgj58pfcnd",
+        "original": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "story": "https://aihot.news/story/c70e72b8-3e63-404c-908b-710642ed14eb"
       },
       "sourceCount": 3,
-      "signalCount": 17,
-      "participantCount": 20,
+      "signalCount": 6,
+      "participantCount": 9,
       "sourceNames": [
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "The Decoder：AI News（RSS）",
+        "TechCrunch：AI（RSS）",
+        "The Verge：AI（RSS）",
         "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-08T06:56:00.000Z"
+      "latestAt": "2026-12-09T14:30:00.000Z"
     },
     {
-      "rank": 5,
-      "id": "vyidfimzzdlvaggg5j3inpio8",
-      "storyPublicId": "56f8f4e4-955e-4b3d-9a6d-00088b720908",
-      "title": "数学家称借助Claude证明abc猜想",
+      "rank": 9,
+      "id": "iahqfkqu72941us2es24p9b4c",
+      "storyPublicId": "97a9fac3-122e-4bc2-b78d-49f9f862cd7c",
+      "title": "OpenRouter年度报告：智能体token用量达人类8.3倍",
       "source": {
-        "name": "X：Rohan Paul (@rohanpaul_ai)"
+        "name": "X：OpenRouter (@OpenRouter)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/vyidfimzzdlvaggg5j3inpio8",
-        "original": "https://x.com/rohanpaul_ai/status/2130142830475788675",
-        "story": "https://aihot.news/story/56f8f4e4-955e-4b3d-9a6d-00088b720908"
+        "aihot": "https://aihot.news/items/iahqfkqu72941us2es24p9b4c",
+        "original": "https://x.com/OpenRouter/status/2128525957765976489",
+        "story": "https://aihot.news/story/97a9fac3-122e-4bc2-b78d-49f9f862cd7c"
       },
       "sourceCount": 1,
       "signalCount": 11,
       "participantCount": 12,
       "sourceNames": [
-        "X：Rohan Paul (@rohanpaul_ai)"
+        "X：OpenRouter (@OpenRouter)"
       ],
-      "latestAt": "2026-12-08T03:30:01.000Z"
+      "latestAt": "2026-12-08T16:01:24.000Z"
     },
     {
-      "rank": 6,
-      "id": "hnd22inik5hmn1ydr5uu1bzm5",
-      "storyPublicId": "64c83a56-c894-4eee-a50f-fe157651ab42",
-      "title": "Suno公布AI音乐变现原则，将推人类创作标识",
-      "source": {
-        "name": "Suno：Blog（网页）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5",
-        "original": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
-        "story": "https://aihot.news/story/64c83a56-c894-4eee-a50f-fe157651ab42"
-      },
-      "sourceCount": 5,
-      "signalCount": 6,
-      "participantCount": 11,
-      "sourceNames": [
-        "The Decoder：AI News（RSS）",
-        "IT之家·人工智能",
-        "X：Suno (@suno)",
-        "TechCrunch：AI（RSS）",
-        "Suno：Blog（网页）"
-      ],
-      "latestAt": "2026-12-08T08:52:05.000Z"
-    },
-    {
-      "rank": 7,
-      "id": "kwznnzlh7yfhqjwc45u575o69",
-      "storyPublicId": "f1405ab5-c5b4-4152-ad3b-b369c7e786a4",
-      "title": "Meta 的 Muse 智能体扩展至欧盟与瑞士",
-      "source": {
-        "name": "X：Muse（Meta 个人智能体官方号） (@Muse)"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/kwznnzlh7yfhqjwc45u575o69",
-        "original": "https://x.com/Muse/status/2129940740986098044",
-        "story": "https://aihot.news/story/f1405ab5-c5b4-4152-ad3b-b369c7e786a4"
-      },
-      "sourceCount": 3,
-      "signalCount": 10,
-      "participantCount": 13,
-      "sourceNames": [
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "X：David Singleton（Meta MSL 工程副总裁，Muse） (@dps)",
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-07T19:11:09.000Z"
-    },
-    {
-      "rank": 8,
-      "id": "vt5jfvqcrsnuf3kgqdgewilx7",
-      "storyPublicId": "468e7452-5e67-4a4a-96e3-426221739601",
-      "title": "纽约时报起诉SpaceX用其文章训练Grok",
+      "rank": 10,
+      "id": "rsmqme10x4o0jd09vni9l7lvg",
+      "storyPublicId": "b5033204-2ea1-4849-ad61-b146dc700051",
+      "title": "Canva发布AI助手Cora，称运营成本降九成",
       "source": {
         "name": "The Verge：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/vt5jfvqcrsnuf3kgqdgewilx7",
-        "original": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-        "story": "https://aihot.news/story/468e7452-5e67-4a4a-96e3-426221739601"
+        "aihot": "https://aihot.news/items/rsmqme10x4o0jd09vni9l7lvg",
+        "original": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "story": "https://aihot.news/story/b5033204-2ea1-4849-ad61-b146dc700051"
       },
-      "sourceCount": 1,
-      "signalCount": 7,
-      "participantCount": 8,
-      "sourceNames": [
-        "The Verge：AI（RSS）"
-      ],
-      "latestAt": "2026-12-08T11:35:34.000Z"
-    },
-    {
-      "rank": 9,
-      "id": "v8ll2kxqcobo35vsfut7bu42i",
-      "storyPublicId": "03c0909d-80e6-4593-803c-f10a5af664bd",
-      "title": "Amodei 提 AI 立法五原则，Anthropic 推迟预训练",
-      "source": {
-        "name": "Dario Amodei：Blog（网页）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
-        "original": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "story": "https://aihot.news/story/03c0909d-80e6-4593-803c-f10a5af664bd"
-      },
-      "sourceCount": 3,
-      "signalCount": 11,
+      "sourceCount": 2,
+      "signalCount": 12,
       "participantCount": 14,
       "sourceNames": [
-        "The Decoder：AI News（RSS）",
-        "IT之家·人工智能",
-        "X：Dario Amodei (@DarioAmodei)"
+        "TechCrunch：AI（RSS）",
+        "The Verge：AI（RSS）"
       ],
-      "latestAt": "2026-12-07T16:09:36.000Z"
-    },
-    {
-      "rank": 10,
-      "id": "qvprffe1x0xoni5ckyrohd7fa",
-      "storyPublicId": "f6a01761-3ed9-4ece-9505-2d2b2f708cf4",
-      "title": "Cohere开源发布Transcribe 2及Nano转录模型",
-      "source": {
-        "name": "X：Cohere（@cohere）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/qvprffe1x0xoni5ckyrohd7fa",
-        "original": "https://x.com/cohere/status/2129946885452615697",
-        "story": "https://aihot.news/story/f6a01761-3ed9-4ece-9505-2d2b2f708cf4"
-      },
-      "sourceCount": 4,
-      "signalCount": 5,
-      "participantCount": 9,
-      "sourceNames": [
-        "Simon Willison 博客",
-        "The Decoder：AI News（RSS）",
-        "X：Cohere（@cohere）",
-        "TechCrunch：AI（RSS）"
-      ],
-      "latestAt": "2026-12-07T21:46:56.000Z"
+      "latestAt": "2026-12-08T18:00:00.000Z"
     }
   ]
 }
