@@ -1,34 +1,33 @@
 {
-  "updatedAt": "2026-12-10T17:59:37.905690+00:00",
+  "updatedAt": "2026-12-11T19:22:24.216896+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "id": "ird94foverpioc7i9ypcc8lop",
-      "storyPublicId": "16dd47d6-f3a4-4a35-8b23-0b879de7295f",
-      "title": "Google 发布 Nano Banana 3，主打分层精准编辑",
+      "id": "nzxyrbu2dkgzh74kwba92j9f6",
+      "storyPublicId": "65e078da-5023-43fb-816c-a8dd94c15c05",
+      "title": "Google 发布两款 Gemini 语音转写模型",
       "source": {
-        "name": "Google DeepMind：Blog（RSS）"
+        "name": "Google Blog：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
-        "original": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-        "story": "https://aihot.news/story/16dd47d6-f3a4-4a35-8b23-0b879de7295f"
+        "aihot": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+        "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "story": "https://aihot.news/story/65e078da-5023-43fb-816c-a8dd94c15c05"
       },
-      "sourceCount": 7,
-      "signalCount": 49,
-      "participantCount": 56,
+      "sourceCount": 6,
+      "signalCount": 19,
+      "participantCount": 25,
       "sourceNames": [
-        "X：Artificial Analysis (@ArtificialAnlys)",
-        "X：Gemini (@GeminiApp)",
-        "X：Higgsfield AI (@higgsfield)",
-        "公众号：数字生命卡兹克",
+        "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
         "IT之家·人工智能",
         "The Decoder：AI News（RSS）",
-        "X：fal (@fal)"
+        "The Verge：AI（RSS）",
+        "X：Artificial Analysis (@ArtificialAnlys)",
+        "X：Rohan Paul (@rohanpaul_ai)"
       ],
-      "latestAt": "2026-12-09T21:51:04.000Z"
+      "latestAt": "2026-12-11T10:53:13.000Z"
     },
     {
       "rank": 2,
@@ -43,21 +42,45 @@
         "original": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
         "story": "https://aihot.news/story/c4338859-82c6-4ce7-b720-1dc94bd4a83b"
       },
-      "sourceCount": 6,
-      "signalCount": 18,
-      "participantCount": 24,
+      "sourceCount": 7,
+      "signalCount": 20,
+      "participantCount": 27,
       "sourceNames": [
+        "X：OpenClaw (@openclaw)",
         "IT之家·人工智能",
         "X：Google (@Google)",
+        "OpenClaw：Blog（网页）",
         "X：indigo (@indigox)",
         "X：Ammaar Reshi (@ammaar)",
-        "X：opencode (@opencode)",
-        "X：OpenClaw (@openclaw)"
+        "X：opencode (@opencode)"
       ],
-      "latestAt": "2026-12-10T07:17:33.320Z"
+      "latestAt": "2026-12-10T21:34:26.000Z"
     },
     {
       "rank": 3,
+      "id": "vpopkx98s6mpp9coxhi7hhvh2",
+      "storyPublicId": "3aabd081-71a3-4091-8bdb-36fef02d65b1",
+      "title": "METR评审后，Anthropic上调AI研发自动化风险评级",
+      "source": {
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/vpopkx98s6mpp9coxhi7hhvh2",
+        "original": "https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/",
+        "story": "https://aihot.news/story/3aabd081-71a3-4091-8bdb-36fef02d65b1"
+      },
+      "sourceCount": 3,
+      "signalCount": 9,
+      "participantCount": 12,
+      "sourceNames": [
+        "The Decoder：AI News（RSS）",
+        "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+        "X：Rohan Paul (@rohanpaul_ai)"
+      ],
+      "latestAt": "2026-12-11T12:29:30.000Z"
+    },
+    {
+      "rank": 4,
       "id": "wccql804om0qway3ngd09pfw7",
       "storyPublicId": "c9e8941e-4a86-4fce-9e02-6894c85fc3d0",
       "title": "英伟达将黄仁勋基本年薪降至1美元",
@@ -70,8 +93,8 @@
         "story": "https://aihot.news/story/c9e8941e-4a86-4fce-9e02-6894c85fc3d0"
       },
       "sourceCount": 2,
-      "signalCount": 20,
-      "participantCount": 22,
+      "signalCount": 21,
+      "participantCount": 23,
       "sourceNames": [
         "TechCrunch：AI（RSS）",
         "英伟达证券申报"
@@ -79,107 +102,29 @@
       "latestAt": "2026-12-09T21:48:56.000Z"
     },
     {
-      "rank": 4,
-      "id": "c7mjld28rsiewm5w08u7v9nss",
-      "storyPublicId": "c70e72b8-3e63-404c-908b-710642ed14eb",
-      "title": "谷歌全球上线企业版 Gemini 智能体，可调用竞品模型",
-      "source": {
-        "name": "X：Sundar Pichai (@sundarpichai)"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
-        "original": "https://x.com/sundarpichai/status/2130707563381694577",
-        "story": "https://aihot.news/story/c70e72b8-3e63-404c-908b-710642ed14eb"
-      },
-      "sourceCount": 5,
-      "signalCount": 14,
-      "participantCount": 19,
-      "sourceNames": [
-        "X：Google (@Google)",
-        "The Decoder：AI News（RSS）",
-        "TechCrunch：AI（RSS）",
-        "The Verge：AI（RSS）",
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-10T00:43:41.000Z"
-    },
-    {
       "rank": 5,
-      "id": "xewg81umh2zcxcz81e6yjieky",
-      "storyPublicId": "4e33cc8b-929c-4d27-81e8-1df00b4ac97b",
-      "title": "Claude 上线 Explore 测试版，可共享并改编 Artifacts",
+      "id": "qpxu178xrildm3xpyotq3hiet",
+      "storyPublicId": "ca5446e0-6c82-45f3-8664-b5b711ce24d7",
+      "title": "DeepMind 发布 AlphaFold Kinome 激酶信号预测模型",
       "source": {
-        "name": "Claude：Blog（网页）"
+        "name": "Google DeepMind：Blog（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/xewg81umh2zcxcz81e6yjieky",
-        "original": "https://claude.com/resources/articles/explore-artifacts",
-        "story": "https://aihot.news/story/4e33cc8b-929c-4d27-81e8-1df00b4ac97b"
+        "aihot": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
+        "original": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "story": "https://aihot.news/story/ca5446e0-6c82-45f3-8664-b5b711ce24d7"
       },
-      "sourceCount": 5,
-      "signalCount": 12,
-      "participantCount": 17,
+      "sourceCount": 2,
+      "signalCount": 9,
+      "participantCount": 11,
       "sourceNames": [
-        "X：Addy Osmani (@addyosmani)",
         "IT之家·人工智能",
-        "X：indigo (@indigox)",
-        "TechCrunch：AI（RSS）",
-        "Claude 应用发布说明"
+        "X：Demis Hassabis (@demishassabis)"
       ],
-      "latestAt": "2026-12-10T07:19:07.000Z"
+      "latestAt": "2026-12-11T11:54:57.900Z"
     },
     {
       "rank": 6,
-      "id": "lnyv9zrzkr45ruc04y4c8043i",
-      "storyPublicId": "d7df498b-22be-4c46-b508-9c9abd2be5fd",
-      "title": "Claude 五小时发现新矮行星候选体",
-      "source": {
-        "name": "Anthropic：Research（发表成果 · 网页）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
-        "original": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-        "story": "https://aihot.news/story/d7df498b-22be-4c46-b508-9c9abd2be5fd"
-      },
-      "sourceCount": 4,
-      "signalCount": 20,
-      "participantCount": 24,
-      "sourceNames": [
-        "The Decoder：AI News（RSS）",
-        "IT之家·人工智能",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "X：Anthropic (@AnthropicAI)"
-      ],
-      "latestAt": "2026-12-10T16:40:59.000Z"
-    },
-    {
-      "rank": 7,
-      "id": "mdnbpchto936h3xvw6ocp92r1",
-      "storyPublicId": "d4c61ac4-1a2b-4e9f-99dd-57cd09340b6e",
-      "title": "Anthropic 禁止用 Claude 破解主流密码学",
-      "source": {
-        "name": "TechCrunch：AI（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/mdnbpchto936h3xvw6ocp92r1",
-        "original": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-        "story": "https://aihot.news/story/d4c61ac4-1a2b-4e9f-99dd-57cd09340b6e"
-      },
-      "sourceCount": 6,
-      "signalCount": 21,
-      "participantCount": 27,
-      "sourceNames": [
-        "Hacker News：AI 热帖",
-        "IT之家·人工智能",
-        "The Verge：AI（RSS）",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "TechCrunch：AI（RSS）",
-        "Simon Willison 博客"
-      ],
-      "latestAt": "2026-12-09T01:28:15.487Z"
-    },
-    {
-      "rank": 8,
       "id": "tjukcpsv6j7yvmdeggqszfife",
       "storyPublicId": "fd9f7fd8-76e8-44f4-bd72-29ae96b561e7",
       "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
@@ -191,18 +136,19 @@
         "original": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
         "story": "https://aihot.news/story/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7"
       },
-      "sourceCount": 3,
-      "signalCount": 10,
-      "participantCount": 13,
+      "sourceCount": 4,
+      "signalCount": 11,
+      "participantCount": 15,
       "sourceNames": [
-        "IT之家·人工智能",
+        "The Decoder：AI News（RSS）",
         "X：Rohan Paul (@rohanpaul_ai)",
+        "IT之家·人工智能",
         "X：OpenAI (@OpenAI)"
       ],
-      "latestAt": "2026-12-09T23:01:02.140Z"
+      "latestAt": "2026-12-11T16:19:10.000Z"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "id": "igxkzuz9vx7tdooak9514r7eg",
       "storyPublicId": "3598f4a2-3f59-44dd-b851-8420513e5d04",
       "title": "OpenAI为ChatGPT新增暴力内容警告与锁定",
@@ -215,8 +161,8 @@
         "story": "https://aihot.news/story/3598f4a2-3f59-44dd-b851-8420513e5d04"
       },
       "sourceCount": 3,
-      "signalCount": 7,
-      "participantCount": 10,
+      "signalCount": 10,
+      "participantCount": 13,
       "sourceNames": [
         "The Verge：AI（RSS）",
         "IT之家·人工智能",
@@ -225,26 +171,72 @@
       "latestAt": "2026-12-09T23:19:04.000Z"
     },
     {
-      "rank": 10,
-      "id": "z0o1t3hzpysd8oz1g6moybqqi",
-      "storyPublicId": "ad199b85-4311-4c88-829c-d306129950be",
-      "title": "Midjourney发布V9图像模型并开放老用户试用",
+      "rank": 8,
+      "id": "jgg0i29t3o1eycc24c3wev0fx",
+      "storyPublicId": "49bd934f-e6c9-434e-87b0-34b8e08b8efd",
+      "title": "Claude Duet 结束研究预览，在 150 多国上线",
       "source": {
-        "name": "X：Midjourney (@midjourney)"
+        "name": "Claude：Blog（网页）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi",
-        "original": "https://x.com/midjourney/status/2130759354194518145",
-        "story": "https://aihot.news/story/ad199b85-4311-4c88-829c-d306129950be"
+        "aihot": "https://aihot.news/items/jgg0i29t3o1eycc24c3wev0fx",
+        "original": "https://claude.com/blog/claude-duet",
+        "story": "https://aihot.news/story/49bd934f-e6c9-434e-87b0-34b8e08b8efd"
+      },
+      "sourceCount": 4,
+      "signalCount": 6,
+      "participantCount": 10,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "The Decoder：AI News（RSS）",
+        "Claude：YouTube（RSS）",
+        "Claude 应用发布说明"
+      ],
+      "latestAt": "2026-12-10T22:42:39.317Z"
+    },
+    {
+      "rank": 9,
+      "id": "wctathi3cdtkseqitsmshhn4b",
+      "storyPublicId": "7b4024a1-e8a0-4826-a4e8-03dca55d3ccf",
+      "title": "谷歌14年工程师因AI安全担忧公开辞职",
+      "source": {
+        "name": "TechCrunch：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/wctathi3cdtkseqitsmshhn4b",
+        "original": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "story": "https://aihot.news/story/7b4024a1-e8a0-4826-a4e8-03dca55d3ccf"
+      },
+      "sourceCount": 2,
+      "signalCount": 6,
+      "participantCount": 8,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "TechCrunch：AI（RSS）"
+      ],
+      "latestAt": "2026-12-11T00:00:58.317Z"
+    },
+    {
+      "rank": 10,
+      "id": "ul5z58kthpadhttbxlt8crxnc",
+      "storyPublicId": "b06c01a6-efea-4446-b5dc-5a45c73d3428",
+      "title": "亚马逊明年进军移动AI设备，2027年起推Alexa新品",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ul5z58kthpadhttbxlt8crxnc",
+        "original": "https://www.ithome.com/1/040/179.htm",
+        "story": "https://aihot.news/story/b06c01a6-efea-4446-b5dc-5a45c73d3428"
       },
       "sourceCount": 2,
       "signalCount": 8,
       "participantCount": 10,
       "sourceNames": [
-        "IT之家·人工智能",
-        "X：Midjourney (@midjourney)"
+        "Ars Technica：AI（RSS）",
+        "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-10T03:32:31.423Z"
+      "latestAt": "2026-12-10T19:48:22.000Z"
     }
   ]
 }
