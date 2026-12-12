@@ -1,10 +1,83 @@
 {
-  "updatedAt": "2026-12-11T19:22:24.216896+00:00",
+  "updatedAt": "2026-12-12T17:59:53.321927+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
     {
       "rank": 1,
+      "id": "mz54uur4c8h4i2f5qi6j6zn5d",
+      "storyPublicId": "efef26d9-76ad-48e2-970d-ed4dd1b520d2",
+      "title": "OpenAI发布GPT-6.3 Astra，付费套餐用量提升3倍",
+      "source": {
+        "name": "OpenAI 官网动态"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+        "original": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "story": "https://aihot.news/story/efef26d9-76ad-48e2-970d-ed4dd1b520d2"
+      },
+      "sourceCount": 12,
+      "signalCount": 66,
+      "participantCount": 78,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Greg Brockman (@gdb)",
+        "X：Artificial Analysis (@ArtificialAnlys)",
+        "公众号：数字生命卡兹克",
+        "Simon Willison 博客",
+        "X：Cognition (@cognition)",
+        "The Decoder：AI News（RSS）",
+        "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)"
+      ],
+      "latestAt": "2026-12-12T17:44:31.000Z"
+    },
+    {
+      "rank": 2,
+      "id": "qyyrsr3luxlp9j6tgunrqtpph",
+      "storyPublicId": "3137e9e9-d273-43bc-989d-504a03c7abb7",
+      "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+      "source": {
+        "name": "X：OpenAI Developers (@OpenAIDevs)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+        "original": "https://x.com/OpenAIDevs/status/2131467777986945381",
+        "story": "https://aihot.news/story/3137e9e9-d273-43bc-989d-504a03c7abb7"
+      },
+      "sourceCount": 3,
+      "signalCount": 12,
+      "participantCount": 15,
+      "sourceNames": [
+        "X：OpenAI Developers (@OpenAIDevs)",
+        "X：indigo (@indigox)",
+        "Vercel AI 动态"
+      ],
+      "latestAt": "2026-12-11T23:50:05.000Z"
+    },
+    {
+      "rank": 3,
+      "id": "fhsy0bk5ooeglrqtr6kjv0k43",
+      "storyPublicId": "290719e6-e4be-43b9-a355-fff1e957bf5b",
+      "title": "Anthropic 联创夫妇向近 2000 万美国儿童赠股",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/fhsy0bk5ooeglrqtr6kjv0k43",
+        "original": "https://x.com/rohanpaul_ai/status/2131446683146047812",
+        "story": "https://aihot.news/story/290719e6-e4be-43b9-a355-fff1e957bf5b"
+      },
+      "sourceCount": 2,
+      "signalCount": 8,
+      "participantCount": 10,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Rohan Paul (@rohanpaul_ai)"
+      ],
+      "latestAt": "2026-12-12T01:30:06.157Z"
+    },
+    {
+      "rank": 4,
       "id": "nzxyrbu2dkgzh74kwba92j9f6",
       "storyPublicId": "65e078da-5023-43fb-816c-a8dd94c15c05",
       "title": "Google 发布两款 Gemini 语音转写模型",
@@ -17,8 +90,8 @@
         "story": "https://aihot.news/story/65e078da-5023-43fb-816c-a8dd94c15c05"
       },
       "sourceCount": 6,
-      "signalCount": 19,
-      "participantCount": 25,
+      "signalCount": 12,
+      "participantCount": 18,
       "sourceNames": [
         "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
         "IT之家·人工智能",
@@ -30,34 +103,7 @@
       "latestAt": "2026-12-11T10:53:13.000Z"
     },
     {
-      "rank": 2,
-      "id": "jtlb30g27wqyt8d2ost34n8b6",
-      "storyPublicId": "c4338859-82c6-4ce7-b720-1dc94bd4a83b",
-      "title": "Google AI Ultra 试点接入 7 款第三方编码工具",
-      "source": {
-        "name": "Google Blog：AI（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
-        "original": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-        "story": "https://aihot.news/story/c4338859-82c6-4ce7-b720-1dc94bd4a83b"
-      },
-      "sourceCount": 7,
-      "signalCount": 20,
-      "participantCount": 27,
-      "sourceNames": [
-        "X：OpenClaw (@openclaw)",
-        "IT之家·人工智能",
-        "X：Google (@Google)",
-        "OpenClaw：Blog（网页）",
-        "X：indigo (@indigox)",
-        "X：Ammaar Reshi (@ammaar)",
-        "X：opencode (@opencode)"
-      ],
-      "latestAt": "2026-12-10T21:34:26.000Z"
-    },
-    {
-      "rank": 3,
+      "rank": 5,
       "id": "vpopkx98s6mpp9coxhi7hhvh2",
       "storyPublicId": "3aabd081-71a3-4091-8bdb-36fef02d65b1",
       "title": "METR评审后，Anthropic上调AI研发自动化风险评级",
@@ -70,8 +116,8 @@
         "story": "https://aihot.news/story/3aabd081-71a3-4091-8bdb-36fef02d65b1"
       },
       "sourceCount": 3,
-      "signalCount": 9,
-      "participantCount": 12,
+      "signalCount": 11,
+      "participantCount": 14,
       "sourceNames": [
         "The Decoder：AI News（RSS）",
         "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
@@ -80,163 +126,112 @@
       "latestAt": "2026-12-11T12:29:30.000Z"
     },
     {
-      "rank": 4,
-      "id": "wccql804om0qway3ngd09pfw7",
-      "storyPublicId": "c9e8941e-4a86-4fce-9e02-6894c85fc3d0",
-      "title": "英伟达将黄仁勋基本年薪降至1美元",
-      "source": {
-        "name": "英伟达证券申报"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/wccql804om0qway3ngd09pfw7",
-        "original": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-        "story": "https://aihot.news/story/c9e8941e-4a86-4fce-9e02-6894c85fc3d0"
-      },
-      "sourceCount": 2,
-      "signalCount": 21,
-      "participantCount": 23,
-      "sourceNames": [
-        "TechCrunch：AI（RSS）",
-        "英伟达证券申报"
-      ],
-      "latestAt": "2026-12-09T21:48:56.000Z"
-    },
-    {
-      "rank": 5,
-      "id": "qpxu178xrildm3xpyotq3hiet",
-      "storyPublicId": "ca5446e0-6c82-45f3-8664-b5b711ce24d7",
-      "title": "DeepMind 发布 AlphaFold Kinome 激酶信号预测模型",
-      "source": {
-        "name": "Google DeepMind：Blog（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
-        "original": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-        "story": "https://aihot.news/story/ca5446e0-6c82-45f3-8664-b5b711ce24d7"
-      },
-      "sourceCount": 2,
-      "signalCount": 9,
-      "participantCount": 11,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "X：Demis Hassabis (@demishassabis)"
-      ],
-      "latestAt": "2026-12-11T11:54:57.900Z"
-    },
-    {
       "rank": 6,
-      "id": "tjukcpsv6j7yvmdeggqszfife",
-      "storyPublicId": "fd9f7fd8-76e8-44f4-bd72-29ae96b561e7",
-      "title": "OpenAI公布ChatGPT单次查询水电消耗估算",
+      "id": "y7nk77dxae51qwi826gpmvbho",
+      "storyPublicId": "0cf0f02a-0464-43db-b253-ed1878937b74",
+      "title": "Thinking Machines 开源循环模型 Inkling 2 Mini",
       "source": {
-        "name": "OpenAI 官网动态"
+        "name": "Thinking Machines Lab：News（网页）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
-        "original": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-        "story": "https://aihot.news/story/fd9f7fd8-76e8-44f4-bd72-29ae96b561e7"
-      },
-      "sourceCount": 4,
-      "signalCount": 11,
-      "participantCount": 15,
-      "sourceNames": [
-        "The Decoder：AI News（RSS）",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "IT之家·人工智能",
-        "X：OpenAI (@OpenAI)"
-      ],
-      "latestAt": "2026-12-11T16:19:10.000Z"
-    },
-    {
-      "rank": 7,
-      "id": "igxkzuz9vx7tdooak9514r7eg",
-      "storyPublicId": "3598f4a2-3f59-44dd-b851-8420513e5d04",
-      "title": "OpenAI为ChatGPT新增暴力内容警告与锁定",
-      "source": {
-        "name": "The Verge：AI（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/igxkzuz9vx7tdooak9514r7eg",
-        "original": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-        "story": "https://aihot.news/story/3598f4a2-3f59-44dd-b851-8420513e5d04"
-      },
-      "sourceCount": 3,
-      "signalCount": 10,
-      "participantCount": 13,
-      "sourceNames": [
-        "The Verge：AI（RSS）",
-        "IT之家·人工智能",
-        "X：Rohan Paul (@rohanpaul_ai)"
-      ],
-      "latestAt": "2026-12-09T23:19:04.000Z"
-    },
-    {
-      "rank": 8,
-      "id": "jgg0i29t3o1eycc24c3wev0fx",
-      "storyPublicId": "49bd934f-e6c9-434e-87b0-34b8e08b8efd",
-      "title": "Claude Duet 结束研究预览，在 150 多国上线",
-      "source": {
-        "name": "Claude：Blog（网页）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/jgg0i29t3o1eycc24c3wev0fx",
-        "original": "https://claude.com/blog/claude-duet",
-        "story": "https://aihot.news/story/49bd934f-e6c9-434e-87b0-34b8e08b8efd"
-      },
-      "sourceCount": 4,
-      "signalCount": 6,
-      "participantCount": 10,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "The Decoder：AI News（RSS）",
-        "Claude：YouTube（RSS）",
-        "Claude 应用发布说明"
-      ],
-      "latestAt": "2026-12-10T22:42:39.317Z"
-    },
-    {
-      "rank": 9,
-      "id": "wctathi3cdtkseqitsmshhn4b",
-      "storyPublicId": "7b4024a1-e8a0-4826-a4e8-03dca55d3ccf",
-      "title": "谷歌14年工程师因AI安全担忧公开辞职",
-      "source": {
-        "name": "TechCrunch：AI（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/wctathi3cdtkseqitsmshhn4b",
-        "original": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-        "story": "https://aihot.news/story/7b4024a1-e8a0-4826-a4e8-03dca55d3ccf"
+        "aihot": "https://aihot.news/items/y7nk77dxae51qwi826gpmvbho",
+        "original": "https://thinkingmachines.ai/news/inkling-2-mini/",
+        "story": "https://aihot.news/story/0cf0f02a-0464-43db-b253-ed1878937b74"
       },
       "sourceCount": 2,
       "signalCount": 6,
       "participantCount": 8,
       "sourceNames": [
-        "IT之家·人工智能",
-        "TechCrunch：AI（RSS）"
+        "MarkTechPost（RSS）",
+        "X：Thinking Machines (@thinkymachines)"
       ],
-      "latestAt": "2026-12-11T00:00:58.317Z"
+      "latestAt": "2026-12-12T00:56:45.000Z"
     },
     {
-      "rank": 10,
-      "id": "ul5z58kthpadhttbxlt8crxnc",
-      "storyPublicId": "b06c01a6-efea-4446-b5dc-5a45c73d3428",
-      "title": "亚马逊明年进军移动AI设备，2027年起推Alexa新品",
+      "rank": 7,
+      "id": "xnm1wzk6fs79ltp092k6aykdn",
+      "storyPublicId": "3a02418e-e2da-45d1-a321-70e4b5457bfb",
+      "title": "OpenAI 首款消费级硬件推迟至 2027 年",
       "source": {
         "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/ul5z58kthpadhttbxlt8crxnc",
-        "original": "https://www.ithome.com/1/040/179.htm",
-        "story": "https://aihot.news/story/b06c01a6-efea-4446-b5dc-5a45c73d3428"
+        "aihot": "https://aihot.news/items/xnm1wzk6fs79ltp092k6aykdn",
+        "original": "https://www.ithome.com/1/040/814.htm",
+        "story": "https://aihot.news/story/3a02418e-e2da-45d1-a321-70e4b5457bfb"
       },
-      "sourceCount": 2,
-      "signalCount": 8,
-      "participantCount": 10,
+      "sourceCount": 1,
+      "signalCount": 6,
+      "participantCount": 7,
       "sourceNames": [
-        "Ars Technica：AI（RSS）",
         "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-10T19:48:22.000Z"
+      "latestAt": "2026-12-12T00:55:32.753Z"
+    },
+    {
+      "rank": 8,
+      "id": "frs3rt298w08azgn34o3ctc6c",
+      "storyPublicId": "f8a4eca6-59a8-49c7-9e80-776e68b6c73d",
+      "title": "ChatGPT 在技术对话中识别中风前兆",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/frs3rt298w08azgn34o3ctc6c",
+        "original": "https://www.ithome.com/1/040/818.htm",
+        "story": "https://aihot.news/story/f8a4eca6-59a8-49c7-9e80-776e68b6c73d"
+      },
+      "sourceCount": 2,
+      "signalCount": 4,
+      "participantCount": 6,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Greg Brockman (@gdb)"
+      ],
+      "latestAt": "2026-12-12T01:16:04.777Z"
+    },
+    {
+      "rank": 9,
+      "id": "re03nlhbtsufdsbsxm12854u8",
+      "storyPublicId": "69e59faa-4e24-440e-aaa8-7af2e49a2906",
+      "title": "Anthropic推演AI能力加速：219组情景指向2028年",
+      "source": {
+        "name": "Anthropic：Research（发表成果 · 网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/re03nlhbtsufdsbsxm12854u8",
+        "original": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+        "story": "https://aihot.news/story/69e59faa-4e24-440e-aaa8-7af2e49a2906"
+      },
+      "sourceCount": 2,
+      "signalCount": 5,
+      "participantCount": 7,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "The Decoder：AI News（RSS）"
+      ],
+      "latestAt": "2026-12-12T07:09:56.247Z"
+    },
+    {
+      "rank": 10,
+      "id": "oos98zw9h1cnmyudeo4ycih7f",
+      "storyPublicId": "e63204c4-bc52-44e3-9c11-6cd63213a336",
+      "title": "马斯克预测智能体Token消耗将达人类千倍",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/oos98zw9h1cnmyudeo4ycih7f",
+        "original": "https://www.ithome.com/1/040/952.htm",
+        "story": "https://aihot.news/story/e63204c4-bc52-44e3-9c11-6cd63213a336"
+      },
+      "sourceCount": 1,
+      "signalCount": 4,
+      "participantCount": 5,
+      "sourceNames": [
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-12T07:15:58.457Z"
     }
   ]
 }
