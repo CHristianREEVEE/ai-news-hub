@@ -1,6 +1,246 @@
 {
-  "updatedAt": "2026-12-15T22:57:00.981840+00:00",
+  "updatedAt": "2026-12-16T14:14:06.330949+00:00",
   "source": "aihot.virxact.com",
-  "count": 0,
-  "items": []
+  "count": 10,
+  "items": [
+    {
+      "rank": 1,
+      "id": "bmyeqhrjzv7kug05nh2vpkmmo",
+      "storyPublicId": "628686ae-fc7b-4791-ae43-4432834cb19e",
+      "title": "OpenAI 推出 Skydive：语音操控 Mac 电脑",
+      "source": {
+        "name": "OpenAI 官网动态"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+        "original": "https://openai.com/index/meet-skydive",
+        "story": "https://aihot.news/story/628686ae-fc7b-4791-ae43-4432834cb19e"
+      },
+      "sourceCount": 7,
+      "signalCount": 68,
+      "participantCount": 75,
+      "sourceNames": [
+        "The Verge：AI（RSS）",
+        "MarkTechPost（RSS）",
+        "IT之家·人工智能",
+        "X：ChatGPT (@ChatGPT)",
+        "The Decoder：AI News（RSS）",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "TechCrunch：AI（RSS）"
+      ],
+      "latestAt": "2026-12-16T13:00:00.000Z"
+    },
+    {
+      "rank": 2,
+      "id": "u6hvs5td40v3gdd4s3frj82pj",
+      "storyPublicId": "1a63dfee-0634-4ca0-93c1-8a9749200751",
+      "title": "DeepSeek 发布 V4.1-Flash-1214，强化电脑操作与并行工具调用",
+      "source": {
+        "name": "DeepSeek：API 更新日志"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
+        "original": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新",
+        "story": "https://aihot.news/story/1a63dfee-0634-4ca0-93c1-8a9749200751"
+      },
+      "sourceCount": 12,
+      "signalCount": 32,
+      "participantCount": 44,
+      "sourceNames": [
+        "X：硅基流动 SiliconFlow (@SiliconFlowAI)",
+        "X：Artificial Analysis (@ArtificialAnlys)",
+        "X：opencode (@opencode)",
+        "X：Arena (@arena)",
+        "Vercel AI 动态",
+        "The Decoder：AI News（RSS）",
+        "公众号：百度智能云（文心）",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-16T04:02:12.000Z"
+    },
+    {
+      "rank": 3,
+      "id": "ssgeznz3f2afa7a2dpstpjgmd",
+      "storyPublicId": "94ff9bbc-827f-4710-97cc-7e1093652d68",
+      "title": "Google DeepMind 发布音乐模型 Lyria 4",
+      "source": {
+        "name": "Google Blog：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd",
+        "original": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "story": "https://aihot.news/story/94ff9bbc-827f-4710-97cc-7e1093652d68"
+      },
+      "sourceCount": 5,
+      "signalCount": 24,
+      "participantCount": 29,
+      "sourceNames": [
+        "The Decoder：AI News（RSS）",
+        "IT之家·人工智能",
+        "X：Demis Hassabis (@demishassabis)",
+        "The Verge：AI（RSS）",
+        "Ars Technica：AI（RSS）"
+      ],
+      "latestAt": "2026-12-16T09:08:30.000Z"
+    },
+    {
+      "rank": 4,
+      "id": "q9n0abof5x8p52jx77ixuaccb",
+      "storyPublicId": "18301055-14a2-476f-909a-ef87c404f6f7",
+      "title": "Google 改版 Gemini 智能体并新增 Agent 标签页",
+      "source": {
+        "name": "X：Gemini (@GeminiApp)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+        "original": "https://x.com/GeminiApp/status/2132522045238051174",
+        "story": "https://aihot.news/story/18301055-14a2-476f-909a-ef87c404f6f7"
+      },
+      "sourceCount": 5,
+      "signalCount": 27,
+      "participantCount": 32,
+      "sourceNames": [
+        "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+        "IT之家·人工智能",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "Ars Technica：AI（RSS）",
+        "The Verge：AI（RSS）"
+      ],
+      "latestAt": "2026-12-16T03:04:55.000Z"
+    },
+    {
+      "rank": 5,
+      "id": "vbj99a725hztidz61bhr44jg9",
+      "storyPublicId": "b00c5570-c66e-4df6-9f60-824224b6e9ca",
+      "title": "Google 发布 Gemini Decision 2 决策模型",
+      "source": {
+        "name": "Google DeepMind：Blog（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
+        "original": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "story": "https://aihot.news/story/b00c5570-c66e-4df6-9f60-824224b6e9ca"
+      },
+      "sourceCount": 4,
+      "signalCount": 13,
+      "participantCount": 17,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+        "X：Artificial Analysis (@ArtificialAnlys)",
+        "Vercel AI 动态"
+      ],
+      "latestAt": "2026-12-15T23:10:30.667Z"
+    },
+    {
+      "rank": 6,
+      "id": "bv46ydj3kaw23qpp6k5zebenc",
+      "storyPublicId": "38d08c0a-e90d-4d69-b8d4-fdf88dd5a8f6",
+      "title": "Anthropic发布智能体团队规模化研究报告",
+      "source": {
+        "name": "Anthropic：The Institute（旗舰研究长文 · 网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc",
+        "original": "https://www.anthropic.com/institute/scaling-agents",
+        "story": "https://aihot.news/story/38d08c0a-e90d-4d69-b8d4-fdf88dd5a8f6"
+      },
+      "sourceCount": 2,
+      "signalCount": 13,
+      "participantCount": 15,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Anthropic (@AnthropicAI)"
+      ],
+      "latestAt": "2026-12-16T01:53:25.853Z"
+    },
+    {
+      "rank": 7,
+      "id": "z8enyv5g8lft89ijjtyklftfa",
+      "storyPublicId": "effc7936-7f46-4d10-8ec7-69d3e547034b",
+      "title": "GPT-6.3 Astra 复原碎纸文档",
+      "source": {
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/z8enyv5g8lft89ijjtyklftfa",
+        "original": "https://x.com/rohanpaul_ai/status/2132975258944897070",
+        "story": "https://aihot.news/story/effc7936-7f46-4d10-8ec7-69d3e547034b"
+      },
+      "sourceCount": 1,
+      "signalCount": 11,
+      "participantCount": 12,
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)"
+      ],
+      "latestAt": "2026-12-15T23:05:05.000Z"
+    },
+    {
+      "rank": 8,
+      "id": "lb7avl62nv0pw35hldars53gg",
+      "storyPublicId": "5124035f-1ac1-42aa-9ed5-8f1ba441b4c3",
+      "title": "火山引擎发布Seedance 2.6视频生成模型",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lb7avl62nv0pw35hldars53gg",
+        "original": "https://www.ithome.com/1/042/676.htm",
+        "story": "https://aihot.news/story/5124035f-1ac1-42aa-9ed5-8f1ba441b4c3"
+      },
+      "sourceCount": 2,
+      "signalCount": 8,
+      "participantCount": 10,
+      "sourceNames": [
+        "公众号：火山引擎",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-16T06:46:40.000Z"
+    },
+    {
+      "rank": 9,
+      "id": "jzgpu4ylpv71667cqkn2damj2",
+      "storyPublicId": "30fbdb7f-15f2-4392-a176-90e8189b69a0",
+      "title": "Claude 推出手机主屏小组件 beta 版",
+      "source": {
+        "name": "Claude：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2",
+        "original": "https://claude.com/blog/make-widgets",
+        "story": "https://aihot.news/story/30fbdb7f-15f2-4392-a176-90e8189b69a0"
+      },
+      "sourceCount": 4,
+      "signalCount": 17,
+      "participantCount": 21,
+      "sourceNames": [
+        "TechCrunch：AI（RSS）",
+        "The Decoder：AI News（RSS）",
+        "IT之家·人工智能",
+        "X：Addy Osmani (@addyosmani)"
+      ],
+      "latestAt": "2026-12-15T12:24:20.000Z"
+    },
+    {
+      "rank": 10,
+      "id": "vdx3m6lo0slcdufhx2nzkrmxr",
+      "storyPublicId": "aec83d31-3a5f-4d84-8bac-88186d0227bc",
+      "title": "OpenAI 提交 Jalapeño 芯片 AgentX 基准成绩",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/vdx3m6lo0slcdufhx2nzkrmxr",
+        "original": "https://www.ithome.com/1/042/607.htm",
+        "story": "https://aihot.news/story/aec83d31-3a5f-4d84-8bac-88186d0227bc"
+      },
+      "sourceCount": 1,
+      "signalCount": 9,
+      "participantCount": 10,
+      "sourceNames": [
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-16T02:31:59.177Z"
+    }
+  ]
 }
