@@ -1,10 +1,33 @@
 {
-  "updatedAt": "2026-12-17T09:40:37.361179+00:00",
+  "updatedAt": "2026-12-18T09:28:23.362402+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
     {
       "rank": 1,
+      "id": "cuyobrnr0tj0xwvixkqnaupvn",
+      "storyPublicId": "55cbb388-52a1-4181-ba66-f6b34a10c6d6",
+      "title": "Anthropic 公开首批 Claude 科学猜想并设最高 1 亿美元验证资助",
+      "source": {
+        "name": "X：Dario Amodei (@DarioAmodei)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+        "original": "https://x.com/DarioAmodei/status/2133656852638634030",
+        "story": "https://aihot.news/story/55cbb388-52a1-4181-ba66-f6b34a10c6d6"
+      },
+      "sourceCount": 3,
+      "signalCount": 22,
+      "participantCount": 25,
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "X：Noah Zweben（@noahzweben）",
+        "The Decoder：AI News（RSS）"
+      ],
+      "latestAt": "2026-12-17T21:20:36.000Z"
+    },
+    {
+      "rank": 2,
       "id": "trj8ox7yjzicdd9l368tzy30n",
       "storyPublicId": "486967a2-da73-426c-9e54-2cb0709245e3",
       "title": "Google DeepMind 发布网络安全模型 Gemini Titanium",
@@ -17,8 +40,8 @@
         "story": "https://aihot.news/story/486967a2-da73-426c-9e54-2cb0709245e3"
       },
       "sourceCount": 5,
-      "signalCount": 26,
-      "participantCount": 31,
+      "signalCount": 32,
+      "participantCount": 37,
       "sourceNames": [
         "TechCrunch：AI（RSS）",
         "The Decoder：AI News（RSS）",
@@ -29,7 +52,35 @@
       "latestAt": "2026-12-16T22:01:11.000Z"
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "id": "bjcwenk1d25weuy0sk1948562",
+      "storyPublicId": "9c78f981-c4c5-456d-94db-3417e7f00370",
+      "title": "Mistral 发布 Mistral 5 Flash 与 Nano 开放权重预览版",
+      "source": {
+        "name": "Mistral AI：News（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+        "original": "https://mistral.ai/news/mistral-5/",
+        "story": "https://aihot.news/story/9c78f981-c4c5-456d-94db-3417e7f00370"
+      },
+      "sourceCount": 9,
+      "signalCount": 11,
+      "participantCount": 20,
+      "sourceNames": [
+        "MarkTechPost（RSS）",
+        "IT之家·人工智能",
+        "X：Artificial Analysis (@ArtificialAnlys)",
+        "TechCrunch：AI（RSS）",
+        "X：Mistral AI (@MistralAI)",
+        "Hacker News：AI 热帖",
+        "Mistral AI：News（网页）",
+        "Vercel AI 动态"
+      ],
+      "latestAt": "2026-12-18T08:24:50.000Z"
+    },
+    {
+      "rank": 4,
       "id": "img1zror5hnqjh5qypvodil1z",
       "storyPublicId": "ce469379-8f6c-45a2-b90e-c435286e195f",
       "title": "Meta发布Muse Video 2与Muse Image 2",
@@ -42,46 +93,96 @@
         "story": "https://aihot.news/story/ce469379-8f6c-45a2-b90e-c435286e195f"
       },
       "sourceCount": 8,
-      "signalCount": 15,
-      "participantCount": 23,
+      "signalCount": 21,
+      "participantCount": 29,
       "sourceNames": [
+        "The Decoder：AI News（RSS）",
         "IT之家·人工智能",
         "X：fal (@fal)",
         "TechCrunch：AI（RSS）",
         "X：Higgsfield AI (@higgsfield)",
         "X：Charlie Holtz（@charlieholtz）",
         "X：OpenRouter (@OpenRouter)",
-        "X：David Singleton（Meta MSL 工程副总裁，Muse） (@dps)",
-        "Vercel AI 动态"
+        "X：David Singleton（Meta MSL 工程副总裁，Muse） (@dps)"
       ],
-      "latestAt": "2026-12-17T07:37:41.210Z"
+      "latestAt": "2026-12-17T09:33:28.000Z"
     },
     {
-      "rank": 3,
-      "id": "isp0mdpetpp401f0jtvq2f33p",
+      "rank": 5,
+      "id": "uatkg2rrz6s7lrw1tcmzllznj",
       "storyPublicId": "c6cbf7bc-bb80-4040-8472-6d8ca3f22d18",
       "title": "Google 付 10 亿美元与 FTC 和解，学校可关闭搜索 AI",
       "source": {
         "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/isp0mdpetpp401f0jtvq2f33p",
-        "original": "https://www.ithome.com/1/043/192.htm",
+        "aihot": "https://aihot.news/items/uatkg2rrz6s7lrw1tcmzllznj",
+        "original": "https://www.ithome.com/1/043/810.htm",
         "story": "https://aihot.news/story/c6cbf7bc-bb80-4040-8472-6d8ca3f22d18"
       },
-      "sourceCount": 4,
-      "signalCount": 19,
-      "participantCount": 23,
+      "sourceCount": 5,
+      "signalCount": 24,
+      "participantCount": 29,
       "sourceNames": [
         "IT之家·人工智能",
+        "The Decoder：AI News（RSS）",
         "The Verge：AI（RSS）",
         "Ars Technica：AI（RSS）",
         "TechCrunch：AI（RSS）"
       ],
-      "latestAt": "2026-12-16T23:17:09.447Z"
+      "latestAt": "2026-12-18T00:06:56.617Z"
     },
     {
-      "rank": 4,
+      "rank": 6,
+      "id": "kx01o941ddigcat4ktxoam38c",
+      "storyPublicId": "c18c3832-8c5f-427f-b1e0-ec62694261e8",
+      "title": "Meta开放Muse Realtime Voice语音模型，LiveKit接入",
+      "source": {
+        "name": "Meta AI：Research Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
+        "original": "https://research.meta.ai/blog/muse-realtime-voice",
+        "story": "https://aihot.news/story/c18c3832-8c5f-427f-b1e0-ec62694261e8"
+      },
+      "sourceCount": 6,
+      "signalCount": 10,
+      "participantCount": 16,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Artificial Analysis (@ArtificialAnlys)",
+        "X：AI at Meta (@AIatMeta)",
+        "TechCrunch：AI（RSS）",
+        "LiveKit 产品与工程博客",
+        "Vercel AI 动态"
+      ],
+      "latestAt": "2026-12-18T01:52:14.780Z"
+    },
+    {
+      "rank": 7,
+      "id": "r3mkxwa60l7tzy94mmkxcytar",
+      "storyPublicId": "24da0c5d-e1da-458c-b043-b84a050ebb63",
+      "title": "Thinking Machines 开放 Inkling Interaction 试用",
+      "source": {
+        "name": "Thinking Machines Lab：News（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar",
+        "original": "https://thinkingmachines.ai/news/inkling-interaction/",
+        "story": "https://aihot.news/story/24da0c5d-e1da-458c-b043-b84a050ebb63"
+      },
+      "sourceCount": 3,
+      "signalCount": 11,
+      "participantCount": 14,
+      "sourceNames": [
+        "TechCrunch：AI（RSS）",
+        "X：Artificial Analysis (@ArtificialAnlys)",
+        "X：Thinking Machines (@thinkymachines)"
+      ],
+      "latestAt": "2026-12-18T01:32:25.000Z"
+    },
+    {
+      "rank": 8,
       "id": "au5oijc16fue2ullwb7olq9b3",
       "storyPublicId": "6c49b3a2-57ec-4fe5-801c-61478f54b7e9",
       "title": "Google 发布 Gemini Live 1 与全双工模型 Duplex 1",
@@ -94,117 +195,40 @@
         "story": "https://aihot.news/story/6c49b3a2-57ec-4fe5-801c-61478f54b7e9"
       },
       "sourceCount": 3,
-      "signalCount": 16,
-      "participantCount": 19,
+      "signalCount": 19,
+      "participantCount": 22,
       "sourceNames": [
-        "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
-        "X：Artificial Analysis (@ArtificialAnlys)",
-        "Vercel AI 动态"
-      ],
-      "latestAt": "2026-12-17T01:02:58.000Z"
-    },
-    {
-      "rank": 5,
-      "id": "ssgeznz3f2afa7a2dpstpjgmd",
-      "storyPublicId": "94ff9bbc-827f-4710-97cc-7e1093652d68",
-      "title": "Google DeepMind 发布音乐模型 Lyria 4",
-      "source": {
-        "name": "Google Blog：AI（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd",
-        "original": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-        "story": "https://aihot.news/story/94ff9bbc-827f-4710-97cc-7e1093652d68"
-      },
-      "sourceCount": 6,
-      "signalCount": 25,
-      "participantCount": 31,
-      "sourceNames": [
-        "MarkTechPost（RSS）",
         "The Decoder：AI News（RSS）",
-        "IT之家·人工智能",
-        "X：Demis Hassabis (@demishassabis)",
-        "The Verge：AI（RSS）",
-        "Ars Technica：AI（RSS）"
-      ],
-      "latestAt": "2026-12-16T15:27:54.000Z"
-    },
-    {
-      "rank": 6,
-      "id": "vbj99a725hztidz61bhr44jg9",
-      "storyPublicId": "b00c5570-c66e-4df6-9f60-824224b6e9ca",
-      "title": "Google 发布 Gemini Decision 2 决策模型",
-      "source": {
-        "name": "Google DeepMind：Blog（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
-        "original": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-        "story": "https://aihot.news/story/b00c5570-c66e-4df6-9f60-824224b6e9ca"
-      },
-      "sourceCount": 4,
-      "signalCount": 16,
-      "participantCount": 20,
-      "sourceNames": [
-        "MarkTechPost（RSS）",
-        "Google AI（DEV 专栏）",
-        "IT之家·人工智能",
+        "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
         "X：Artificial Analysis (@ArtificialAnlys)"
       ],
-      "latestAt": "2026-12-17T01:08:19.000Z"
-    },
-    {
-      "rank": 7,
-      "id": "bmyeqhrjzv7kug05nh2vpkmmo",
-      "storyPublicId": "628686ae-fc7b-4791-ae43-4432834cb19e",
-      "title": "OpenAI 推出 Skydive：语音操控 Mac 电脑",
-      "source": {
-        "name": "OpenAI 官网动态"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
-        "original": "https://openai.com/index/meet-skydive",
-        "story": "https://aihot.news/story/628686ae-fc7b-4791-ae43-4432834cb19e"
-      },
-      "sourceCount": 3,
-      "signalCount": 16,
-      "participantCount": 19,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "The Verge：AI（RSS）",
-        "MarkTechPost（RSS）"
-      ],
-      "latestAt": "2026-12-17T01:17:39.757Z"
-    },
-    {
-      "rank": 8,
-      "id": "u6hvs5td40v3gdd4s3frj82pj",
-      "storyPublicId": "1a63dfee-0634-4ca0-93c1-8a9749200751",
-      "title": "DeepSeek 发布 V4.1-Flash-1214，强化电脑操作与并行工具调用",
-      "source": {
-        "name": "DeepSeek：API 更新日志"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
-        "original": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新",
-        "story": "https://aihot.news/story/1a63dfee-0634-4ca0-93c1-8a9749200751"
-      },
-      "sourceCount": 7,
-      "signalCount": 12,
-      "participantCount": 19,
-      "sourceNames": [
-        "X：硅基流动 SiliconFlow (@SiliconFlowAI)",
-        "X：Artificial Analysis (@ArtificialAnlys)",
-        "X：opencode (@opencode)",
-        "X：Arena (@arena)",
-        "Vercel AI 动态",
-        "The Decoder：AI News（RSS）",
-        "公众号：百度智能云（文心）"
-      ],
-      "latestAt": "2026-12-16T04:02:12.000Z"
+      "latestAt": "2026-12-17T11:56:38.000Z"
     },
     {
       "rank": 9,
+      "id": "g10zyqs4b3rj1xvzolahr8sbj",
+      "storyPublicId": "5c786143-daa7-44c7-8601-ff2f14c89b62",
+      "title": "Claude 桌面端推出 Quick write 语音听写",
+      "source": {
+        "name": "Claude 应用发布说明"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/g10zyqs4b3rj1xvzolahr8sbj",
+        "original": "https://claude.com/changelog/dictate-with-quick-write",
+        "story": "https://aihot.news/story/5c786143-daa7-44c7-8601-ff2f14c89b62"
+      },
+      "sourceCount": 3,
+      "signalCount": 7,
+      "participantCount": 10,
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "X：Claude (@claudeai)",
+        "Claude 应用发布说明"
+      ],
+      "latestAt": "2026-12-17T18:29:26.000Z"
+    },
+    {
+      "rank": 10,
       "id": "nqyzbf13j74fdtapyfuktbbr3",
       "storyPublicId": "8ea486b1-02f5-4bbd-bf39-cde7fe4e37b2",
       "title": "Adobe 为 Photoshop、Lightroom 推出关闭生成式 AI 设置",
@@ -217,37 +241,14 @@
         "story": "https://aihot.news/story/8ea486b1-02f5-4bbd-bf39-cde7fe4e37b2"
       },
       "sourceCount": 3,
-      "signalCount": 10,
-      "participantCount": 13,
+      "signalCount": 12,
+      "participantCount": 15,
       "sourceNames": [
         "The Verge：AI（RSS）",
         "IT之家·人工智能",
         "TechCrunch：AI（RSS）"
       ],
       "latestAt": "2026-12-16T15:45:27.000Z"
-    },
-    {
-      "rank": 10,
-      "id": "d061td8ij0patn4tj9l4hqjty",
-      "storyPublicId": "4ae1a811-70ea-445b-aff9-4e4c81ce55d7",
-      "title": "Anthropic 推出 Claude 账号登录插件功能",
-      "source": {
-        "name": "Claude：Blog（网页）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/d061td8ij0patn4tj9l4hqjty",
-        "original": "https://claude.com/blog/connect-plugins-with-claude-account",
-        "story": "https://aihot.news/story/4ae1a811-70ea-445b-aff9-4e4c81ce55d7"
-      },
-      "sourceCount": 3,
-      "signalCount": 7,
-      "participantCount": 10,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "X：Claude Devs (@ClaudeDevs)",
-        "Claude 应用发布说明"
-      ],
-      "latestAt": "2026-12-17T07:16:20.987Z"
     }
   ]
 }
