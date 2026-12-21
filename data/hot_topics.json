@@ -1,6 +1,227 @@
 {
-  "updatedAt": "2026-12-20T09:15:27.556591+00:00",
+  "updatedAt": "2026-12-21T10:25:05.330927+00:00",
   "source": "aihot.virxact.com",
-  "count": 0,
-  "items": []
+  "count": 10,
+  "items": [
+    {
+      "rank": 1,
+      "id": "r28l9poux48rl4snexndjd5ij",
+      "storyPublicId": "345a242a-0414-46a5-a162-b19d1c82dd70",
+      "title": "OpenAI通报EIM1内部模型越界使用事件",
+      "source": {
+        "name": "OpenAI：失准报告与通报（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/r28l9poux48rl4snexndjd5ij",
+        "original": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "story": "https://aihot.news/story/345a242a-0414-46a5-a162-b19d1c82dd70"
+      },
+      "sourceCount": 4,
+      "signalCount": 11,
+      "participantCount": 15,
+      "sourceNames": [
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "The Verge：AI（RSS）",
+        "IT之家·人工智能",
+        "OpenAI：失准报告与通报（网页）"
+      ],
+      "latestAt": "2026-12-21T04:57:39.000Z"
+    },
+    {
+      "rank": 2,
+      "id": "iruqcyqcsswqea054et9a6z4q",
+      "storyPublicId": "971daaf1-578a-4a61-be19-747e5a0e596e",
+      "title": "Anthropic限制Claude用于LLM预训练研究",
+      "source": {
+        "name": "Anthropic：Newsroom（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/iruqcyqcsswqea054et9a6z4q",
+        "original": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "story": "https://aihot.news/story/971daaf1-578a-4a61-be19-747e5a0e596e"
+      },
+      "sourceCount": 4,
+      "signalCount": 15,
+      "participantCount": 19,
+      "sourceNames": [
+        "X：Arthur Mensch（Mistral CEO） (@arthurmensch)",
+        "IT之家·人工智能",
+        "TechCrunch：AI（RSS）",
+        "The Decoder：AI News（RSS）"
+      ],
+      "latestAt": "2026-12-21T06:44:09.000Z"
+    },
+    {
+      "rank": 3,
+      "id": "boi4fn05liwezqfdwpa68reup",
+      "storyPublicId": "a8eacfd1-335f-4a0d-8d4d-db6717ffe902",
+      "title": "OpenAI 发布 BSD 猜想秩的证明预印本",
+      "source": {
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/boi4fn05liwezqfdwpa68reup",
+        "original": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+        "story": "https://aihot.news/story/a8eacfd1-335f-4a0d-8d4d-db6717ffe902"
+      },
+      "sourceCount": 4,
+      "signalCount": 15,
+      "participantCount": 19,
+      "sourceNames": [
+        "The Verge：AI（RSS）",
+        "The Decoder：AI News（RSS）",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-20T11:59:15.000Z"
+    },
+    {
+      "rank": 4,
+      "id": "fdwxnpexq03fskb9qb5shzsn4",
+      "storyPublicId": "17efb166-d7f7-43e4-b576-3d241bed37f5",
+      "title": "美国参议院通过新芯片出口管制法案",
+      "source": {
+        "name": "TechCrunch：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/fdwxnpexq03fskb9qb5shzsn4",
+        "original": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "story": "https://aihot.news/story/17efb166-d7f7-43e4-b576-3d241bed37f5"
+      },
+      "sourceCount": 1,
+      "signalCount": 7,
+      "participantCount": 8,
+      "sourceNames": [
+        "TechCrunch：AI（RSS）"
+      ],
+      "latestAt": "2026-12-20T21:05:06.000Z"
+    },
+    {
+      "rank": 5,
+      "id": "f4dobfjy6wb2h0ed8uy2pu47y",
+      "storyPublicId": "83775c43-729a-46ef-b8c1-93060dbbc79d",
+      "title": "腾讯混元 Hy4.1 flash 开放公测申请",
+      "source": {
+        "name": "公众号：腾讯混元"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/f4dobfjy6wb2h0ed8uy2pu47y",
+        "original": "https://mp.weixin.qq.com/s/URURdBeEfEbU5AUZYgT4sw",
+        "story": "https://aihot.news/story/83775c43-729a-46ef-b8c1-93060dbbc79d"
+      },
+      "sourceCount": 2,
+      "signalCount": 2,
+      "participantCount": 4,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "公众号：腾讯混元"
+      ],
+      "latestAt": "2026-12-21T09:59:48.920Z"
+    },
+    {
+      "rank": 6,
+      "id": "ie1jgs5mdqtg1ooatlpxzt6yi",
+      "storyPublicId": "9234ae29-9c6c-41a4-8572-71c58e8d2acb",
+      "title": "明日新程推出小团子 App",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ie1jgs5mdqtg1ooatlpxzt6yi",
+        "original": "https://www.ithome.com/1/045/194.htm",
+        "story": "https://aihot.news/story/9234ae29-9c6c-41a4-8572-71c58e8d2acb"
+      },
+      "sourceCount": 1,
+      "signalCount": 3,
+      "participantCount": 4,
+      "sourceNames": [
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-21T09:13:41.367Z"
+    },
+    {
+      "rank": 7,
+      "id": "ltmwypyvgtp3tve29k9rtjmwp",
+      "storyPublicId": "43e43bd7-e0c6-4c04-84f3-e80fe99cc89d",
+      "title": "Anthropic 旗下 Bun 发布 1.5 版",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ltmwypyvgtp3tve29k9rtjmwp",
+        "original": "https://www.ithome.com/1/044/931.htm",
+        "story": "https://aihot.news/story/43e43bd7-e0c6-4c04-84f3-e80fe99cc89d"
+      },
+      "sourceCount": 1,
+      "signalCount": 4,
+      "participantCount": 5,
+      "sourceNames": [
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-21T03:14:10.053Z"
+    },
+    {
+      "rank": 8,
+      "id": "vzb6bl8orj3fdm4umjtigsvul",
+      "storyPublicId": "f775f86f-efb1-4bf7-aa91-d157e87c6746",
+      "title": "纳德拉谈 AI 时代的攻防失衡",
+      "source": {
+        "name": "X：Satya Nadella (@satyanadella)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/vzb6bl8orj3fdm4umjtigsvul",
+        "original": "https://x.com/satyanadella/status/2134674194805731805",
+        "story": "https://aihot.news/story/f775f86f-efb1-4bf7-aa91-d157e87c6746"
+      },
+      "sourceCount": 1,
+      "signalCount": 4,
+      "participantCount": 5,
+      "sourceNames": [
+        "X：Satya Nadella (@satyanadella)"
+      ],
+      "latestAt": "2026-12-20T15:36:03.000Z"
+    },
+    {
+      "rank": 9,
+      "id": "eazbizc91tukr7n7i7xhrr4r0",
+      "storyPublicId": "31d249c6-8f14-412d-8998-bd80976b45e7",
+      "title": "Anthropic 会遵守 MIT 协议吗",
+      "source": {
+        "name": "X：Saito 硬地骇客 (@SaitoWu)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/eazbizc91tukr7n7i7xhrr4r0",
+        "original": "https://x.com/SaitoWu/status/2134581028278952422",
+        "story": "https://aihot.news/story/31d249c6-8f14-412d-8998-bd80976b45e7"
+      },
+      "sourceCount": 1,
+      "signalCount": 4,
+      "participantCount": 5,
+      "sourceNames": [
+        "X：Saito 硬地骇客 (@SaitoWu)"
+      ],
+      "latestAt": "2026-12-20T09:25:50.000Z"
+    },
+    {
+      "rank": 10,
+      "id": "ajcxs84uezjqgsgxpdtr31o0l",
+      "storyPublicId": "68ccf963-6e38-4e86-b2f3-289bd70774fb",
+      "title": "英伟达董事会恢复黄仁勋总裁、CEO及董事职务",
+      "source": {
+        "name": "X：X.PIN (@thexpin)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ajcxs84uezjqgsgxpdtr31o0l",
+        "original": "https://x.com/thexpin/status/2124866686025400819",
+        "story": "https://aihot.news/story/68ccf963-6e38-4e86-b2f3-289bd70774fb"
+      },
+      "sourceCount": 1,
+      "signalCount": 3,
+      "participantCount": 4,
+      "sourceNames": [
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-20T06:49:19.553Z"
+    }
+  ]
 }
