@@ -1,38 +1,124 @@
 {
-  "updatedAt": "2026-12-23T09:51:39.275058+00:00",
+  "updatedAt": "2026-12-24T10:11:08.097774+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "id": "cj19hq0o4pk3rlkka8hl1v55d",
-      "storyPublicId": "fa8510e6-c5d0-405a-b6a2-0640ff768777",
-      "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，多平台上线",
+      "id": "xca9yhc4as0bozcvqhc3r7am7",
+      "storyPublicId": "63ba9c7c-3eef-4adc-9b57-ff20d499724b",
+      "title": "Altman提议设立联邦AI监管机构并限制模型智能",
       "source": {
-        "name": "Anthropic：Newsroom（网页）"
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d",
-        "original": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "story": "https://aihot.news/story/fa8510e6-c5d0-405a-b6a2-0640ff768777"
+        "aihot": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7",
+        "original": "https://x.com/rohanpaul_ai/status/2135854397049750001",
+        "story": "https://aihot.news/story/63ba9c7c-3eef-4adc-9b57-ff20d499724b"
       },
-      "sourceCount": 14,
-      "signalCount": 50,
-      "participantCount": 64,
+      "sourceCount": 3,
+      "signalCount": 15,
+      "participantCount": 18,
       "sourceNames": [
-        "公众号：卡尔的AI沃茨",
-        "IT之家·人工智能",
-        "Simon Willison 博客",
-        "X：Noah Zweben（@noahzweben）",
-        "X：Perplexity (@perplexity_ai)",
-        "Google AI（DEV 专栏）",
-        "X：Arena (@arena)",
-        "The Decoder：AI News（RSS）"
+        "TechCrunch：AI（RSS）",
+        "X：Rohan Paul (@rohanpaul_ai)",
+        "X：Sam Altman (@sama)"
       ],
-      "latestAt": "2026-12-23T07:29:00.000Z"
+      "latestAt": "2026-12-23T22:19:38.000Z"
     },
     {
       "rank": 2,
+      "id": "lqfl06ja8j1nna6e8q788ivg4",
+      "storyPublicId": "5ed2c156-9baf-4a8c-a5b5-87b94d32d7a4",
+      "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成",
+      "source": {
+        "name": "X：OpenAI Developers (@OpenAIDevs)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+        "original": "https://x.com/OpenAIDevs/status/2135893530501685493",
+        "story": "https://aihot.news/story/5ed2c156-9baf-4a8c-a5b5-87b94d32d7a4"
+      },
+      "sourceCount": 3,
+      "signalCount": 12,
+      "participantCount": 15,
+      "sourceNames": [
+        "The Decoder：AI News（RSS）",
+        "X：Greg Brockman (@gdb)",
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-24T08:50:06.000Z"
+    },
+    {
+      "rank": 3,
+      "id": "r1xbfrq4npflepmtttxcnjzah",
+      "storyPublicId": "358d856f-434c-4149-b409-cb824b10cbb4",
+      "title": "METR 审计 Anthropic 内部智能体：未发现蓄意破坏，监控难跟上",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+        "original": "https://www.ithome.com/1/046/011.htm",
+        "story": "https://aihot.news/story/358d856f-434c-4149-b409-cb824b10cbb4"
+      },
+      "sourceCount": 3,
+      "signalCount": 21,
+      "participantCount": 24,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "The Decoder：AI News（RSS）",
+        "X：Rohan Paul (@rohanpaul_ai)"
+      ],
+      "latestAt": "2026-12-23T23:14:09.770Z"
+    },
+    {
+      "rank": 4,
+      "id": "wzusuwd43ezotysz17kgi1trm",
+      "storyPublicId": "83775c43-729a-46ef-b8c1-93060dbbc79d",
+      "title": "腾讯混元发布并开源 Hy4.1 flash 模型",
+      "source": {
+        "name": "腾讯混元 GitHub"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/wzusuwd43ezotysz17kgi1trm",
+        "original": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "story": "https://aihot.news/story/83775c43-729a-46ef-b8c1-93060dbbc79d"
+      },
+      "sourceCount": 4,
+      "signalCount": 4,
+      "participantCount": 8,
+      "sourceNames": [
+        "X：腾讯混元 (@TencentHunyuan)",
+        "IT之家·人工智能",
+        "X：硅基流动 SiliconFlow (@SiliconFlowAI)",
+        "X：Arena (@arena)"
+      ],
+      "latestAt": "2026-12-24T09:51:03.000Z"
+    },
+    {
+      "rank": 5,
+      "id": "n8a9x6lw65lgoiukmnz7kjesv",
+      "storyPublicId": "631d6e16-5be9-45e9-a231-eb8c92d165ec",
+      "title": "Boris Cherny 分享 Claude Code 用法",
+      "source": {
+        "name": "X：Boris Cherny (@bcherny)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/n8a9x6lw65lgoiukmnz7kjesv",
+        "original": "https://x.com/bcherny/status/2135821781680509089",
+        "story": "https://aihot.news/story/631d6e16-5be9-45e9-a231-eb8c92d165ec"
+      },
+      "sourceCount": 1,
+      "signalCount": 6,
+      "participantCount": 7,
+      "sourceNames": [
+        "X：Boris Cherny (@bcherny)"
+      ],
+      "latestAt": "2026-12-23T19:36:09.000Z"
+    },
+    {
+      "rank": 6,
       "id": "r7esqa8l2ajp38b7t1g75e2os",
       "storyPublicId": "6acbc7aa-a535-4ac6-9a6a-42e1d9dcdc33",
       "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash",
@@ -44,210 +130,107 @@
         "original": "https://www.kimi.com/blog/kimi-k3-2-flash",
         "story": "https://aihot.news/story/6acbc7aa-a535-4ac6-9a6a-42e1d9dcdc33"
       },
-      "sourceCount": 8,
-      "signalCount": 26,
-      "participantCount": 34,
+      "sourceCount": 6,
+      "signalCount": 9,
+      "participantCount": 15,
       "sourceNames": [
+        "X：Arena (@arena)",
         "X：Kimi.ai (@Kimi_Moonshot)",
         "X：Tencent WorkBuddy (@WorkBuddy_AI)",
         "IT之家·人工智能",
-        "X：Arena (@arena)",
         "X：opencode (@opencode)",
-        "The Decoder：AI News（RSS）",
-        "X：Artificial Analysis (@ArtificialAnlys)",
-        "Hacker News：AI 热帖"
+        "The Decoder：AI News（RSS）"
       ],
-      "latestAt": "2026-12-23T07:38:56.000Z"
+      "latestAt": "2026-12-23T15:25:23.000Z"
     },
     {
-      "rank": 3,
-      "id": "qkhrryidmc6l63uj8wklbbqka",
-      "storyPublicId": "27ff29cc-f404-442d-a8e7-5f7b91038650",
-      "title": "OpenAI 推出 Voyager 合作计划并开放 GPT-Ada",
-      "source": {
-        "name": "OpenAI 官网动态"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
-        "original": "https://openai.com/index/voyager",
-        "story": "https://aihot.news/story/27ff29cc-f404-442d-a8e7-5f7b91038650"
-      },
-      "sourceCount": 8,
-      "signalCount": 30,
-      "participantCount": 38,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "X：Ed Bayes（OpenAI，Codex 产品设计） (@edbayes)",
-        "TechCrunch：AI（RSS）",
-        "The Decoder：AI News（RSS）",
-        "X：卡尔的 AI 沃茨 (@aiwarts)",
-        "公众号：卡尔的AI沃茨",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "X：Higgsfield AI (@higgsfield)"
-      ],
-      "latestAt": "2026-12-23T05:23:58.703Z"
-    },
-    {
-      "rank": 4,
-      "id": "ji9jj19qdpawqgnlvdea9crrx",
-      "storyPublicId": "fa9a5a77-a8e3-46e3-adc6-135f425ee536",
-      "title": "Meta推出Muse Network与共享空间",
-      "source": {
-        "name": "Meta：Newsroom · AI（RSS）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx",
-        "original": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-        "story": "https://aihot.news/story/fa9a5a77-a8e3-46e3-adc6-135f425ee536"
-      },
-      "sourceCount": 5,
-      "signalCount": 21,
-      "participantCount": 26,
-      "sourceNames": [
-        "X：Muse（Meta 个人智能体官方号） (@Muse)",
-        "TechCrunch：AI（RSS）",
-        "The Verge：AI（RSS）",
-        "IT之家·人工智能",
-        "X：Rohan Paul (@rohanpaul_ai)"
-      ],
-      "latestAt": "2026-12-22T19:00:02.000Z"
-    },
-    {
-      "rank": 5,
-      "id": "r1xbfrq4npflepmtttxcnjzah",
-      "storyPublicId": "358d856f-434c-4149-b409-cb824b10cbb4",
-      "title": "METR 报告：Anthropic 智能体或可隐蔽破坏监督",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
-        "original": "https://www.ithome.com/1/046/011.htm",
-        "story": "https://aihot.news/story/358d856f-434c-4149-b409-cb824b10cbb4"
-      },
-      "sourceCount": 3,
-      "signalCount": 12,
-      "participantCount": 15,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "Hacker News：AI 热帖"
-      ],
-      "latestAt": "2026-12-22T23:12:06.947Z"
-    },
-    {
-      "rank": 6,
-      "id": "roov73xwbpuwn2sz9u1gn04vt",
-      "storyPublicId": "37500d65-1d4f-44cc-a716-ce2911e710ec",
-      "title": "OpenAI 要求推理研究岗位须有安全案例",
+      "rank": 7,
+      "id": "znge7ldaj7bxpcc531ucbvbxb",
+      "storyPublicId": "7f5db592-d118-488b-b34d-2557b6c6bf0e",
+      "title": "OpenAI 预告人类与 GPT-Ada 协作创作内容",
       "source": {
         "name": "X：OpenAI (@OpenAI)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/roov73xwbpuwn2sz9u1gn04vt",
-        "original": "https://x.com/OpenAI/status/2135455971493441626",
-        "story": "https://aihot.news/story/37500d65-1d4f-44cc-a716-ce2911e710ec"
+        "aihot": "https://aihot.news/items/znge7ldaj7bxpcc531ucbvbxb",
+        "original": "https://x.com/OpenAI/status/2135793003688288338",
+        "story": "https://aihot.news/story/7f5db592-d118-488b-b34d-2557b6c6bf0e"
       },
-      "sourceCount": 2,
-      "signalCount": 8,
-      "participantCount": 10,
+      "sourceCount": 1,
+      "signalCount": 7,
+      "participantCount": 8,
       "sourceNames": [
-        "X：Greg Brockman (@gdb)",
-        "IT之家·人工智能"
+        "X：Greg Brockman (@gdb)"
       ],
-      "latestAt": "2026-12-23T07:21:07.000Z"
-    },
-    {
-      "rank": 7,
-      "id": "jpwehcjkij9qjem1cc0nrqizm",
-      "storyPublicId": "d2f01e17-1e76-4614-b57a-ab76be87756a",
-      "title": "DeepSeek 前端现额度管理逻辑，传将向普通用户按量收费",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/jpwehcjkij9qjem1cc0nrqizm",
-        "original": "https://www.ithome.com/1/045/360.htm",
-        "story": "https://aihot.news/story/d2f01e17-1e76-4614-b57a-ab76be87756a"
-      },
-      "sourceCount": 2,
-      "signalCount": 13,
-      "participantCount": 15,
-      "sourceNames": [
-        "X：Rohan Paul (@rohanpaul_ai)",
-        "IT之家·人工智能"
-      ],
-      "latestAt": "2026-12-21T16:27:09.000Z"
+      "latestAt": "2026-12-23T18:25:23.000Z"
     },
     {
       "rank": 8,
-      "id": "lycowsoofeg1wyenyb3zu0miw",
-      "storyPublicId": "7abfbdf3-14e0-403a-96c7-693df120b1be",
-      "title": "亚马逊首次向第三方 AI 助手 Instinct 开放购物服务",
+      "id": "cj19hq0o4pk3rlkka8hl1v55d",
+      "storyPublicId": "fa8510e6-c5d0-405a-b6a2-0640ff768777",
+      "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，多平台上线",
+      "source": {
+        "name": "Anthropic：Newsroom（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d",
+        "original": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "story": "https://aihot.news/story/fa8510e6-c5d0-405a-b6a2-0640ff768777"
+      },
+      "sourceCount": 4,
+      "signalCount": 9,
+      "participantCount": 13,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "The Verge：AI（RSS）",
+        "公众号：卡尔的AI沃茨",
+        "Simon Willison 博客"
+      ],
+      "latestAt": "2026-12-23T15:45:09.037Z"
+    },
+    {
+      "rank": 9,
+      "id": "lunjbst2g4x6hxjja2439u7f8",
+      "storyPublicId": "da59dd65-6dd3-4f28-8439-009411804f31",
+      "title": "Palo Alto Networks 收购 Terra Security",
       "source": {
         "name": "TechCrunch：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/lycowsoofeg1wyenyb3zu0miw",
-        "original": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-        "story": "https://aihot.news/story/7abfbdf3-14e0-403a-96c7-693df120b1be"
+        "aihot": "https://aihot.news/items/lunjbst2g4x6hxjja2439u7f8",
+        "original": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+        "story": "https://aihot.news/story/da59dd65-6dd3-4f28-8439-009411804f31"
       },
-      "sourceCount": 4,
-      "signalCount": 15,
-      "participantCount": 19,
-      "sourceNames": [
-        "The Decoder：AI News（RSS）",
-        "TechCrunch：AI（RSS）",
-        "IT之家·人工智能",
-        "The Verge：AI（RSS）"
-      ],
-      "latestAt": "2026-12-22T14:16:48.000Z"
-    },
-    {
-      "rank": 9,
-      "id": "bf4pus0wqsv4p64pi5i7zrave",
-      "storyPublicId": "bfb23c9b-11da-458b-b5f6-c1a59157dd57",
-      "title": "OpenAI 升级 ChatGPT 金融服务版，接入 GPT-6.3 Astra",
-      "source": {
-        "name": "OpenAI 官网动态"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/bf4pus0wqsv4p64pi5i7zrave",
-        "original": "https://openai.com/index/chatgpt-financial-services-updates",
-        "story": "https://aihot.news/story/bfb23c9b-11da-458b-b5f6-c1a59157dd57"
-      },
-      "sourceCount": 3,
+      "sourceCount": 1,
       "signalCount": 6,
-      "participantCount": 9,
+      "participantCount": 7,
       "sourceNames": [
-        "X：Greg Brockman (@gdb)",
-        "IT之家·人工智能",
-        "X：Rohan Paul (@rohanpaul_ai)"
+        "TechCrunch：AI（RSS）"
       ],
-      "latestAt": "2026-12-22T23:25:29.000Z"
+      "latestAt": "2026-12-23T18:12:10.000Z"
     },
     {
       "rank": 10,
-      "id": "mg9dj01edyq4kqzw2ce4qbe1y",
-      "storyPublicId": "394c60fe-557a-4c98-b03c-dadea8b1207e",
-      "title": "OpenAI发布GPT-6.2 Cyber并扩大与AWS合作",
+      "id": "d4hhqnlmrclsx7d6idtvq95wz",
+      "storyPublicId": "fc5a905b-54af-4de4-9c7c-a366a60a9f84",
+      "title": "智谱GLM-5.4发布并开源，API已上线",
       "source": {
-        "name": "OpenAI 官网动态"
+        "name": "公众号：智谱（GLM）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y",
-        "original": "https://openai.com/index/introducing-gpt-6-2-cyber",
-        "story": "https://aihot.news/story/394c60fe-557a-4c98-b03c-dadea8b1207e"
+        "aihot": "https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz",
+        "original": "https://mp.weixin.qq.com/s/D-IZr-QaT1or_chminK8IQ",
+        "story": "https://aihot.news/story/fc5a905b-54af-4de4-9c7c-a366a60a9f84"
       },
       "sourceCount": 3,
-      "signalCount": 10,
-      "participantCount": 13,
+      "signalCount": 5,
+      "participantCount": 8,
       "sourceNames": [
+        "X：智谱 Z.ai (@Zai_org)",
         "IT之家·人工智能",
-        "X：Greg Brockman (@gdb)",
-        "TechCrunch：AI（RSS）"
+        "vLLM 官方博客（RSS）"
       ],
-      "latestAt": "2026-12-23T05:53:08.937Z"
+      "latestAt": "2026-12-23T15:49:57.000Z"
     }
   ]
 }
