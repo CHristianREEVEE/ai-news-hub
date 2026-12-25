@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:11:08.097774+00:00",
+  "updatedAt": "2026-12-25T10:20:07.726313+00:00",
   "source": "aihot.virxact.com",
   "count": 10,
   "items": [
@@ -17,8 +17,8 @@
         "story": "https://aihot.news/story/63ba9c7c-3eef-4adc-9b57-ff20d499724b"
       },
       "sourceCount": 3,
-      "signalCount": 15,
-      "participantCount": 18,
+      "signalCount": 20,
+      "participantCount": 23,
       "sourceNames": [
         "TechCrunch：AI（RSS）",
         "X：Rohan Paul (@rohanpaul_ai)",
@@ -28,6 +28,49 @@
     },
     {
       "rank": 2,
+      "id": "ycs76jpj8hps5ac0kx3cikrj6",
+      "storyPublicId": "5c9176b1-a1bf-4c9f-b2fb-2c081d1ff28c",
+      "title": "xAI 选定 1.8T looped 模型用于 Grok 4.8",
+      "source": {
+        "name": "X：Elon Musk (@elonmusk, xAI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ycs76jpj8hps5ac0kx3cikrj6",
+        "original": "https://x.com/elonmusk/status/2136222634945790377",
+        "story": "https://aihot.news/story/5c9176b1-a1bf-4c9f-b2fb-2c081d1ff28c"
+      },
+      "sourceCount": 2,
+      "signalCount": 9,
+      "participantCount": 11,
+      "sourceNames": [
+        "IT之家·人工智能",
+        "X：Matt Palmer（SpaceXSI，Grok Bot） (@mattyp)"
+      ],
+      "latestAt": "2026-12-25T01:09:49.233Z"
+    },
+    {
+      "rank": 3,
+      "id": "ai6nzu5bg22cc7sqmzk0xq9mm",
+      "storyPublicId": "4d69dcdc-9594-4d6f-a4e5-a7321f3ab675",
+      "title": "吴永辉将离职字节跳动回美国硅谷",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ai6nzu5bg22cc7sqmzk0xq9mm",
+        "original": "https://www.ithome.com/1/047/270.htm",
+        "story": "https://aihot.news/story/4d69dcdc-9594-4d6f-a4e5-a7321f3ab675"
+      },
+      "sourceCount": 1,
+      "signalCount": 9,
+      "participantCount": 10,
+      "sourceNames": [
+        "IT之家·人工智能"
+      ],
+      "latestAt": "2026-12-25T00:51:31.493Z"
+    },
+    {
+      "rank": 4,
       "id": "lqfl06ja8j1nna6e8q788ivg4",
       "storyPublicId": "5ed2c156-9baf-4a8c-a5b5-87b94d32d7a4",
       "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成",
@@ -40,8 +83,8 @@
         "story": "https://aihot.news/story/5ed2c156-9baf-4a8c-a5b5-87b94d32d7a4"
       },
       "sourceCount": 3,
-      "signalCount": 12,
-      "participantCount": 15,
+      "signalCount": 14,
+      "participantCount": 17,
       "sourceNames": [
         "The Decoder：AI News（RSS）",
         "X：Greg Brockman (@gdb)",
@@ -50,30 +93,7 @@
       "latestAt": "2026-12-24T08:50:06.000Z"
     },
     {
-      "rank": 3,
-      "id": "r1xbfrq4npflepmtttxcnjzah",
-      "storyPublicId": "358d856f-434c-4149-b409-cb824b10cbb4",
-      "title": "METR 审计 Anthropic 内部智能体：未发现蓄意破坏，监控难跟上",
-      "source": {
-        "name": "IT之家·人工智能"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
-        "original": "https://www.ithome.com/1/046/011.htm",
-        "story": "https://aihot.news/story/358d856f-434c-4149-b409-cb824b10cbb4"
-      },
-      "sourceCount": 3,
-      "signalCount": 21,
-      "participantCount": 24,
-      "sourceNames": [
-        "IT之家·人工智能",
-        "The Decoder：AI News（RSS）",
-        "X：Rohan Paul (@rohanpaul_ai)"
-      ],
-      "latestAt": "2026-12-23T23:14:09.770Z"
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "id": "wzusuwd43ezotysz17kgi1trm",
       "storyPublicId": "83775c43-729a-46ef-b8c1-93060dbbc79d",
       "title": "腾讯混元发布并开源 Hy4.1 flash 模型",
@@ -86,8 +106,8 @@
         "story": "https://aihot.news/story/83775c43-729a-46ef-b8c1-93060dbbc79d"
       },
       "sourceCount": 4,
-      "signalCount": 4,
-      "participantCount": 8,
+      "signalCount": 8,
+      "participantCount": 12,
       "sourceNames": [
         "X：腾讯混元 (@TencentHunyuan)",
         "IT之家·人工智能",
@@ -97,140 +117,112 @@
       "latestAt": "2026-12-24T09:51:03.000Z"
     },
     {
-      "rank": 5,
-      "id": "n8a9x6lw65lgoiukmnz7kjesv",
-      "storyPublicId": "631d6e16-5be9-45e9-a231-eb8c92d165ec",
-      "title": "Boris Cherny 分享 Claude Code 用法",
+      "rank": 6,
+      "id": "v5mka46ax2vaaalbugj72j0j0",
+      "storyPublicId": "86466fe8-77c7-4d60-839b-70820dc80028",
+      "title": "Antigravity 应用支持 30 种语言本地化",
       "source": {
-        "name": "X：Boris Cherny (@bcherny)"
+        "name": "X：Google Antigravity (@antigravity)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/n8a9x6lw65lgoiukmnz7kjesv",
-        "original": "https://x.com/bcherny/status/2135821781680509089",
-        "story": "https://aihot.news/story/631d6e16-5be9-45e9-a231-eb8c92d165ec"
+        "aihot": "https://aihot.news/items/v5mka46ax2vaaalbugj72j0j0",
+        "original": "https://x.com/antigravity/status/2136339492994711864",
+        "story": "https://aihot.news/story/86466fe8-77c7-4d60-839b-70820dc80028"
       },
-      "sourceCount": 1,
-      "signalCount": 6,
+      "sourceCount": 2,
+      "signalCount": 5,
       "participantCount": 7,
       "sourceNames": [
-        "X：Boris Cherny (@bcherny)"
-      ],
-      "latestAt": "2026-12-23T19:36:09.000Z"
-    },
-    {
-      "rank": 6,
-      "id": "r7esqa8l2ajp38b7t1g75e2os",
-      "storyPublicId": "6acbc7aa-a535-4ac6-9a6a-42e1d9dcdc33",
-      "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash",
-      "source": {
-        "name": "Moonshot AI：Kimi Blog"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/r7esqa8l2ajp38b7t1g75e2os",
-        "original": "https://www.kimi.com/blog/kimi-k3-2-flash",
-        "story": "https://aihot.news/story/6acbc7aa-a535-4ac6-9a6a-42e1d9dcdc33"
-      },
-      "sourceCount": 6,
-      "signalCount": 9,
-      "participantCount": 15,
-      "sourceNames": [
-        "X：Arena (@arena)",
-        "X：Kimi.ai (@Kimi_Moonshot)",
-        "X：Tencent WorkBuddy (@WorkBuddy_AI)",
         "IT之家·人工智能",
-        "X：opencode (@opencode)",
-        "The Decoder：AI News（RSS）"
+        "X：Google Antigravity (@antigravity)"
       ],
-      "latestAt": "2026-12-23T15:25:23.000Z"
+      "latestAt": "2026-12-25T07:05:09.173Z"
     },
     {
       "rank": 7,
-      "id": "znge7ldaj7bxpcc531ucbvbxb",
-      "storyPublicId": "7f5db592-d118-488b-b34d-2557b6c6bf0e",
-      "title": "OpenAI 预告人类与 GPT-Ada 协作创作内容",
+      "id": "gvizuxj0pdddfk4o8om7q95be",
+      "storyPublicId": "ae347ac4-da1c-4fe1-8f3a-979ab8590b5a",
+      "title": "Antigravity 重置 Gemini 配额",
       "source": {
-        "name": "X：OpenAI (@OpenAI)"
+        "name": "X：Google Antigravity (@antigravity)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/znge7ldaj7bxpcc531ucbvbxb",
-        "original": "https://x.com/OpenAI/status/2135793003688288338",
-        "story": "https://aihot.news/story/7f5db592-d118-488b-b34d-2557b6c6bf0e"
+        "aihot": "https://aihot.news/items/gvizuxj0pdddfk4o8om7q95be",
+        "original": "https://x.com/antigravity/status/2136234006907883978",
+        "story": "https://aihot.news/story/ae347ac4-da1c-4fe1-8f3a-979ab8590b5a"
       },
       "sourceCount": 1,
       "signalCount": 7,
       "participantCount": 8,
       "sourceNames": [
-        "X：Greg Brockman (@gdb)"
+        "X：Google Antigravity (@antigravity)"
       ],
-      "latestAt": "2026-12-23T18:25:23.000Z"
+      "latestAt": "2026-12-24T22:54:11.000Z"
     },
     {
       "rank": 8,
-      "id": "cj19hq0o4pk3rlkka8hl1v55d",
-      "storyPublicId": "fa8510e6-c5d0-405a-b6a2-0640ff768777",
-      "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，多平台上线",
+      "id": "zyyf49a3tfx3klf8ogr2pmctl",
+      "storyPublicId": "d9e3de4d-2c60-4c9e-b8ab-525c035e56fd",
+      "title": "Meta 版权诉讼未删节文件曝光员工内部言论",
       "source": {
-        "name": "Anthropic：Newsroom（网页）"
+        "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d",
-        "original": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "story": "https://aihot.news/story/fa8510e6-c5d0-405a-b6a2-0640ff768777"
+        "aihot": "https://aihot.news/items/zyyf49a3tfx3klf8ogr2pmctl",
+        "original": "https://www.ithome.com/1/047/376.htm",
+        "story": "https://aihot.news/story/d9e3de4d-2c60-4c9e-b8ab-525c035e56fd"
       },
-      "sourceCount": 4,
-      "signalCount": 9,
-      "participantCount": 13,
+      "sourceCount": 2,
+      "signalCount": 4,
+      "participantCount": 6,
       "sourceNames": [
         "IT之家·人工智能",
-        "The Verge：AI（RSS）",
-        "公众号：卡尔的AI沃茨",
-        "Simon Willison 博客"
+        "The Verge：AI（RSS）"
       ],
-      "latestAt": "2026-12-23T15:45:09.037Z"
+      "latestAt": "2026-12-25T03:40:04.063Z"
     },
     {
       "rank": 9,
-      "id": "lunjbst2g4x6hxjja2439u7f8",
-      "storyPublicId": "da59dd65-6dd3-4f28-8439-009411804f31",
-      "title": "Palo Alto Networks 收购 Terra Security",
+      "id": "pmkdfnoakvrcmbpdr913qekzn",
+      "storyPublicId": "6a752b1a-6355-4e5f-9513-ecb110b7e079",
+      "title": "腾讯 QClaw 微信远程办公 AI 助手停运",
       "source": {
-        "name": "TechCrunch：AI（RSS）"
+        "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/lunjbst2g4x6hxjja2439u7f8",
-        "original": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-        "story": "https://aihot.news/story/da59dd65-6dd3-4f28-8439-009411804f31"
+        "aihot": "https://aihot.news/items/pmkdfnoakvrcmbpdr913qekzn",
+        "original": "https://www.ithome.com/1/046/607.htm",
+        "story": "https://aihot.news/story/6a752b1a-6355-4e5f-9513-ecb110b7e079"
       },
       "sourceCount": 1,
-      "signalCount": 6,
-      "participantCount": 7,
+      "signalCount": 8,
+      "participantCount": 9,
       "sourceNames": [
-        "TechCrunch：AI（RSS）"
+        "IT之家·人工智能"
       ],
-      "latestAt": "2026-12-23T18:12:10.000Z"
+      "latestAt": "2026-12-23T16:25:56.623Z"
     },
     {
       "rank": 10,
-      "id": "d4hhqnlmrclsx7d6idtvq95wz",
-      "storyPublicId": "fc5a905b-54af-4de4-9c7c-a366a60a9f84",
-      "title": "智谱GLM-5.4发布并开源，API已上线",
+      "id": "r1xbfrq4npflepmtttxcnjzah",
+      "storyPublicId": "358d856f-434c-4149-b409-cb824b10cbb4",
+      "title": "METR 审计 Anthropic 内部智能体：未发现蓄意破坏，监控难跟上",
       "source": {
-        "name": "公众号：智谱（GLM）"
+        "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/d4hhqnlmrclsx7d6idtvq95wz",
-        "original": "https://mp.weixin.qq.com/s/D-IZr-QaT1or_chminK8IQ",
-        "story": "https://aihot.news/story/fc5a905b-54af-4de4-9c7c-a366a60a9f84"
+        "aihot": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+        "original": "https://www.ithome.com/1/046/011.htm",
+        "story": "https://aihot.news/story/358d856f-434c-4149-b409-cb824b10cbb4"
       },
-      "sourceCount": 3,
-      "signalCount": 5,
-      "participantCount": 8,
+      "sourceCount": 2,
+      "signalCount": 11,
+      "participantCount": 13,
       "sourceNames": [
-        "X：智谱 Z.ai (@Zai_org)",
         "IT之家·人工智能",
-        "vLLM 官方博客（RSS）"
+        "The Decoder：AI News（RSS）"
       ],
-      "latestAt": "2026-12-23T15:49:57.000Z"
+      "latestAt": "2026-12-23T23:14:09.770Z"
     }
   ]
 }
