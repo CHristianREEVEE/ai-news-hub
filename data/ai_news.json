@@ -1,75 +1,98 @@
 {
-  "updatedAt": "2026-12-25T10:20:00.268128+00:00",
+  "updatedAt": "2026-12-26T09:48:12.844544+00:00",
   "source": "aihot.virxact.com",
-  "total": 3,
+  "total": 4,
   "items": [
     {
-      "id": "uvcey9dqk2c1m2hjzgsb5t1w2",
-      "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
-      "originalTitle": "Advent of Claude 2026 - Day 24 - Claude Code - /batch",
-      "summary": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。",
+      "id": "nczv80kvj37s3kd3smmzp4cq9",
+      "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+      "originalTitle": "How to hand Claude Code bigger work",
+      "summary": "Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧，并附可直接复制的提示词片段，面向桌面端和云端使用场景。核心建议包括教会 Claude 启动和测试应用并写成 skill、把\"修一个 bug\"升级为完整目标、让 Claude 在动手前先向你提问、用第二个独立子智能体反驳结论、以及完成前先让 Claude 说明哪些改动最难回滚。",
       "source": {
-        "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+        "name": "X：Addy Osmani (@addyosmani)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
-        "original": "https://x.com/adocomplete/status/2136175075129012321"
+        "aihot": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+        "original": "https://x.com/addyosmani/status/2136723307953262903"
       },
-      "publishedAt": "2026-12-24T19:00:00.000Z",
-      "discoveredAt": "2026-12-24T19:12:55.842Z",
-      "category": "ai-products",
-      "score": 69,
+      "publishedAt": "2026-12-26T07:18:29.000Z",
+      "discoveredAt": "2026-12-26T07:19:02.892Z",
+      "category": "tip",
+      "score": 71,
       "selected": true,
-      "reason": "Anthropic 员工亲自演示 Claude Code 的 /batch 命令，读者可以据此了解大型重构任务如何被拆分成并行智能体执行。",
+      "reason": "作者基于自己使用 Claude Code 的经验整理了 12 条可复用的提示词和技巧，覆盖自我验证、任务授权、双智能体互查等，可直接搬到自己的工作流。",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2"
+        "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9"
       }
     },
     {
-      "id": "q1w8ecepaynjyod9t61ke40ok",
-      "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-      "originalTitle": "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件",
-      "summary": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
+      "id": "n2ykfidncdixvhfih9hubqv8u",
+      "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+      "originalTitle": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
+      "summary": "《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。",
       "source": {
         "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-        "original": "https://www.ithome.com/1/047/138.htm"
+        "aihot": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
+        "original": "https://www.ithome.com/1/047/774.htm"
       },
-      "publishedAt": "2026-12-24T10:44:11.197Z",
-      "discoveredAt": "2026-12-24T11:21:01.430Z",
-      "category": "industry",
+      "publishedAt": "2026-12-25T23:40:43.530Z",
+      "discoveredAt": "2026-12-25T23:56:01.734Z",
+      "category": "paper",
       "score": 80,
       "selected": true,
-      "reason": "文章拆解了藏在 GGUF 聊天模板里的提示词注入攻击链，并给出权限审批与容器隔离等可落地的防护方法。",
+      "reason": "《科学》刊登的研究用 30 个临床场景量化了 AI 问诊在患者异议下让步的程度，给出 96% 与 83% 等可对照的数字。",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok"
+        "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u"
       }
     },
     {
-      "id": "akjungtn94pzj8ltgnab0aroe",
-      "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
-      "originalTitle": "Quality gates for AI agents: block a release when evals fail",
-      "summary": "Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。",
+      "id": "hq0io3psqpz19xvz2ogfelrlr",
+      "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+      "originalTitle": "Kimi K3.2 Flash from @Kimi_Moonshot is live: Moonshot's first Flash model, with 1M context and image and video input, at $0.30/M input an...",
+      "summary": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
       "source": {
-        "name": "Pydantic AI 官方文章"
+        "name": "X：OpenRouter (@OpenRouter)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe",
-        "original": "https://pydantic.dev/articles/ai-agent-quality-gates"
+        "aihot": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr",
+        "original": "https://x.com/OpenRouter/status/2136474367517507698"
       },
-      "publishedAt": "2026-12-24T09:00:00.000Z",
-      "discoveredAt": "2026-12-24T10:32:04.369Z",
-      "category": "tip",
-      "score": 71,
+      "publishedAt": "2026-12-25T14:49:17.000Z",
+      "discoveredAt": "2026-12-25T14:54:02.689Z",
+      "category": "ai-models",
+      "score": 73,
       "selected": true,
-      "reason": "作者用虚构客服智能体实测了 eval 质量门禁，并给出为什么单次运行会漏掉约 1% 回归的数学解释和替代做法。",
+      "reason": "OpenRouter 上线 Moonshot 首个 Flash 模型，原文给出 1M 上下文、多模态输入和具体价格，可直接评估接入成本。",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe"
+        "url": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr"
+      }
+    },
+    {
+      "id": "qcsp74eyqq8qx2fomz2ixaruq",
+      "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+      "originalTitle": "Ling-3.3-flash 正式开源，以更高智效比完成复杂智能体任务",
+      "summary": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。",
+      "source": {
+        "name": "蚂蚁百灵：Developer Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq",
+        "original": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash"
+      },
+      "publishedAt": "2026-12-25T16:00:00.000Z",
+      "discoveredAt": "2026-12-26T09:26:13.326Z",
+      "category": "ai-models",
+      "score": 71,
+      "selected": true,
+      "reason": "蚂蚁百灵官方发布开源模型，给出多份基准分数和架构改动细节，读者可据此评估其在智能体任务上的成本与效果。",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq"
       }
     }
   ]
