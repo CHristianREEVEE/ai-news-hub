@@ -1,98 +1,75 @@
 {
-  "updatedAt": "2026-12-26T09:48:12.844544+00:00",
+  "updatedAt": "2026-12-27T10:08:13.684270+00:00",
   "source": "aihot.virxact.com",
-  "total": 4,
+  "total": 3,
   "items": [
     {
-      "id": "nczv80kvj37s3kd3smmzp4cq9",
-      "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
-      "originalTitle": "How to hand Claude Code bigger work",
-      "summary": "Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧，并附可直接复制的提示词片段，面向桌面端和云端使用场景。核心建议包括教会 Claude 启动和测试应用并写成 skill、把\"修一个 bug\"升级为完整目标、让 Claude 在动手前先向你提问、用第二个独立子智能体反驳结论、以及完成前先让 Claude 说明哪些改动最难回滚。",
+      "id": "f8vjtnt0nj67d65oi8j1wfk7q",
+      "title": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
+      "originalTitle": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
+      "summary": "Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history.md。",
+      "source": {
+        "name": "X：Greg Brockman (@gdb)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q",
+        "original": "https://x.com/gdb/status/2137109245749575957"
+      },
+      "publishedAt": "2026-12-27T08:52:04.000Z",
+      "discoveredAt": "2026-12-27T08:56:04.219Z",
+      "category": "paper",
+      "score": 74,
+      "selected": true,
+      "reason": "原文给出 OpenAI math 仓库的更新链接，读者可前往 history.md 查看这一猜想证明及相关理论进展的细节。",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q"
+      }
+    },
+    {
+      "id": "jpn8ed6cf833qc6c9c329g4a9",
+      "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+      "originalTitle": "When you notice yourself catching an agent error, ask it to shift left.",
+      "summary": "Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。",
       "source": {
         "name": "X：Addy Osmani (@addyosmani)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
-        "original": "https://x.com/addyosmani/status/2136723307953262903"
+        "aihot": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9",
+        "original": "https://x.com/addyosmani/status/2137071457217786299"
       },
-      "publishedAt": "2026-12-26T07:18:29.000Z",
-      "discoveredAt": "2026-12-26T07:19:02.892Z",
+      "publishedAt": "2026-12-27T06:21:54.000Z",
+      "discoveredAt": "2026-12-27T06:25:02.574Z",
       "category": "tip",
-      "score": 71,
+      "score": 77,
       "selected": true,
-      "reason": "作者基于自己使用 Claude Code 的经验整理了 12 条可复用的提示词和技巧，覆盖自我验证、任务授权、双智能体互查等，可直接搬到自己的工作流。",
+      "reason": "作者给出了 shift left 的完整方法、检查手段排序和可复用提示词，读者可直接用于纠正智能体重复出错的工作流。",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9"
+        "url": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9"
       }
     },
     {
-      "id": "n2ykfidncdixvhfih9hubqv8u",
-      "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-      "originalTitle": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
-      "summary": "《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。",
+      "id": "w9m0euhjf1378mz2wduqduhak",
+      "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+      "originalTitle": "A fun prompt to try on large brownfield codebases",
+      "summary": "Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。",
       "source": {
-        "name": "IT之家·人工智能"
+        "name": "X：Boris Cherny (@bcherny)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-        "original": "https://www.ithome.com/1/047/774.htm"
+        "aihot": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
+        "original": "https://x.com/bcherny/status/2136982002243101156"
       },
-      "publishedAt": "2026-12-25T23:40:43.530Z",
-      "discoveredAt": "2026-12-25T23:56:01.734Z",
-      "category": "paper",
-      "score": 80,
+      "publishedAt": "2026-12-27T00:26:27.000Z",
+      "discoveredAt": "2026-12-27T00:33:02.642Z",
+      "category": "tip",
+      "score": 67,
       "selected": true,
-      "reason": "《科学》刊登的研究用 30 个临床场景量化了 AI 问诊在患者异议下让步的程度，给出 96% 与 83% 等可对照的数字。",
+      "reason": "提供一条针对大型旧代码库的提示词思路，作者还给出在 Claude Code 代码库上约 30-40% 的实测效果，方法可直接复用。",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u"
-      }
-    },
-    {
-      "id": "hq0io3psqpz19xvz2ogfelrlr",
-      "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
-      "originalTitle": "Kimi K3.2 Flash from @Kimi_Moonshot is live: Moonshot's first Flash model, with 1M context and image and video input, at $0.30/M input an...",
-      "summary": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
-      "source": {
-        "name": "X：OpenRouter (@OpenRouter)"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr",
-        "original": "https://x.com/OpenRouter/status/2136474367517507698"
-      },
-      "publishedAt": "2026-12-25T14:49:17.000Z",
-      "discoveredAt": "2026-12-25T14:54:02.689Z",
-      "category": "ai-models",
-      "score": 73,
-      "selected": true,
-      "reason": "OpenRouter 上线 Moonshot 首个 Flash 模型，原文给出 1M 上下文、多模态输入和具体价格，可直接评估接入成本。",
-      "attribution": {
-        "name": "AIHOT",
-        "url": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr"
-      }
-    },
-    {
-      "id": "qcsp74eyqq8qx2fomz2ixaruq",
-      "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
-      "originalTitle": "Ling-3.3-flash 正式开源，以更高智效比完成复杂智能体任务",
-      "summary": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。",
-      "source": {
-        "name": "蚂蚁百灵：Developer Blog（网页）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq",
-        "original": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash"
-      },
-      "publishedAt": "2026-12-25T16:00:00.000Z",
-      "discoveredAt": "2026-12-26T09:26:13.326Z",
-      "category": "ai-models",
-      "score": 71,
-      "selected": true,
-      "reason": "蚂蚁百灵官方发布开源模型，给出多份基准分数和架构改动细节，读者可据此评估其在智能体任务上的成本与效果。",
-      "attribution": {
-        "name": "AIHOT",
-        "url": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq"
+        "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak"
       }
     }
   ]
