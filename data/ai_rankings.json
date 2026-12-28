@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:08:00.519823+00:00",
+  "updatedAt": "2026-12-28T11:14:47.189750+00:00",
   "boardCount": 4,
   "sources": [
     "AIHOT",
@@ -10,7 +10,7 @@
       "id": "aihot-overall",
       "name": "AIHOT 总榜",
       "source": "aihot.cn",
-      "updatedAt": "2026-12-27T10:08:00.519839+00:00",
+      "updatedAt": "2026-12-28T11:14:47.189766+00:00",
       "metricLabel": "综合分",
       "items": [
         {
@@ -129,7 +129,7 @@
       "id": "vellum-overall",
       "name": "Vellum · Best Overall",
       "source": "vellum.ai",
-      "updatedAt": "2026-12-27T10:08:00.519846+00:00",
+      "updatedAt": "2026-12-28T11:14:47.189776+00:00",
       "metricLabel": "综合分",
       "items": [
         {
@@ -208,7 +208,7 @@
       "id": "vellum-reasoning",
       "name": "Vellum · Reasoning",
       "source": "vellum.ai",
-      "updatedAt": "2026-12-27T10:08:00.519849+00:00",
+      "updatedAt": "2026-12-28T11:14:47.189781+00:00",
       "metricLabel": "推理分",
       "items": [
         {
@@ -252,7 +252,7 @@
       "id": "vellum-coding",
       "name": "Vellum · Coding",
       "source": "vellum.ai",
-      "updatedAt": "2026-12-27T10:08:00.519851+00:00",
+      "updatedAt": "2026-12-28T11:14:47.189784+00:00",
       "metricLabel": "代码分",
       "items": [
         {
